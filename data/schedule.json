@@ -134,7 +134,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "مکانیک کوانتومی ۲",
-              "prof": "",
+              "prof": "دکتر جهان‌پناه",
               "studentCount": "18",
               "time1": "۸:۰۰ تا ۹:۳۰",
               "time2": "۸:۰۰ تا ۹:۳۰",
@@ -193,8 +193,8 @@
               "name": "کیهان‌شناسی",
               "prof": "",
               "studentCount": "18",
-              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "unitCount": "3"
             },
             {
@@ -239,7 +239,7 @@
               "class1": "",
               "class2": "",
               "day1": "یک‌شنبه",
-              "day2": "سه‌شنبه",
+              "day2": "یک‌شنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -251,7 +251,7 @@
               "prof": "",
               "studentCount": "",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
             },
             {
@@ -2290,6 +2290,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:28:04.254Z",
+  "lastUpdated": "2026-12-25T15:32:52.263Z",
   "version": "7.1.0"
 }
