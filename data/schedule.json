@@ -104,7 +104,7 @@
               "class1": "",
               "class2": "",
               "day1": "یک‌شنبه",
-              "day2": "سه‌شنبه",
+              "day2": "یک‌شنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -114,9 +114,9 @@
               "isLab": false,
               "name": "گرانش",
               "prof": "",
-              "studentCount": "",
+              "studentCount": "17",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
             }
           ],
@@ -176,25 +176,6 @@
               "studentCount": "28",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "سه‌شنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "e370ce24-8984-4964-896b-cf49ae02ae03",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "گرانش",
-              "prof": "",
-              "studentCount": "17",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "unitCount": "3"
             },
             {
@@ -2309,6 +2290,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T14:36:50.676Z",
+  "lastUpdated": "2026-12-25T14:43:19.214Z",
   "version": "7.1.0"
 }
