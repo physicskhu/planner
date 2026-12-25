@@ -172,7 +172,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "کیهان‌شناسی",
-              "prof": "",
+              "prof": "دکتر مؤمنی",
               "studentCount": "18",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T17:24:46.972Z",
+  "lastUpdated": "2026-12-25T17:25:53.555Z",
   "version": "7.1.0"
 }
