@@ -316,7 +316,7 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
+              "day1": "سه‌شنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
               "examLocation": "",
@@ -328,8 +328,8 @@
               "name": "ترمودینامیک و مکانیک آماری ۲",
               "prof": "",
               "studentCount": "31",
-              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
-              "time2": "۱۷:۰۰ تا ۱۸:۳۰",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
             },
             {
@@ -355,7 +355,7 @@
               "class1": "",
               "class2": "",
               "day1": "یک‌شنبه",
-              "day2": "سه‌شنبه",
+              "day2": "یک‌شنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -364,16 +364,16 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "ریاضی فیزیک ۲",
-              "prof": "",
+              "prof": "دکتر جلیلیان",
               "studentCount": "44",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
             },
             {
               "class1": "",
               "class2": "",
-              "day1": "دوشنبه",
+              "day1": "سه‌شنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
               "examLocation": "",
@@ -385,7 +385,7 @@
               "name": "الکترومغناطیس ۱",
               "prof": "دکتر کنجوری",
               "studentCount": "31",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time1": "۸:۰۰ تا ۹:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
               "unitCount": "3"
             },
@@ -393,7 +393,7 @@
               "class1": "",
               "class2": "",
               "day1": "دوشنبه",
-              "day2": "سه‌شنبه",
+              "day2": "دوشنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -405,7 +405,7 @@
               "prof": "",
               "studentCount": "22",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "time2": "۸:۰۰ تا ۹:۳۰",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "unitCount": "3"
             }
           ],
@@ -2290,6 +2290,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T14:43:19.214Z",
+  "lastUpdated": "2026-12-25T14:53:42.798Z",
   "version": "7.1.0"
 }
