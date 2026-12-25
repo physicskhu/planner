@@ -28,7 +28,7 @@
               "class1": "",
               "class2": "",
               "day1": "دوشنبه",
-              "day2": "سه‌شنبه",
+              "day2": "دوشنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -84,7 +84,7 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "دوشنبه",
+              "day1": "سه‌شنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
               "examLocation": "",
@@ -2290,6 +2290,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T14:53:42.798Z",
+  "lastUpdated": "2026-12-25T15:08:16.230Z",
   "version": "7.1.0"
 }
