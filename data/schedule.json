@@ -217,25 +217,6 @@
               "unitCount": "3"
             },
             {
-              "class1": "",
-              "class2": "",
-              "day1": "سه‌شنبه",
-              "day2": "",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "143be2e6-d6bf-4ef1-834c-ff2e031a96a9",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "زبان تخصصی",
-              "prof": "",
-              "studentCount": "22",
-              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
-              "time2": "",
-              "unitCount": "2"
-            },
-            {
               "name": "تقارن و نظریه گروه‌ها",
               "prof": "دکتر واحدی",
               "unitCount": "3",
@@ -291,6 +272,25 @@
               "examTime": "",
               "examLocation": "",
               "id": "3a8c1fec-ccad-4fe7-852d-cb5c6d841403"
+            },
+            {
+              "name": "زبان تخصصی",
+              "prof": "دکتر حیدری",
+              "unitCount": "2",
+              "studentCount": "22",
+              "day1": "سه‌شنبه",
+              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
+              "class1": "",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "143be2e6-d6bf-4ef1-834c-ff2e031a96a9"
             }
           ],
           "ورودی ۱۴۰۴": [
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T17:22:40.470Z",
+  "lastUpdated": "2026-12-25T17:24:46.972Z",
   "version": "7.1.0"
 }
