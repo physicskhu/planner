@@ -75,7 +75,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "تقارن و نظریه گروه‌ها",
-              "prof": "",
+              "prof": "دکتر واحدی",
               "studentCount": "",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۸:۰۰ تا ۹:۳۰",
@@ -2328,6 +2328,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T10:28:57.074Z",
+  "lastUpdated": "2026-12-25T10:30:13.785Z",
   "version": "7.0.8"
 }
