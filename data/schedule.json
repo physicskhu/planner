@@ -8,25 +8,6 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "دوشنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "e3731bfb-decd-4341-822b-4beee5f011cb",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "بلورشناسی",
-              "prof": "دکتر جلیلیان",
-              "studentCount": "11",
-              "time1": "۸:۰۰ تا ۹:۳۰",
-              "time2": "۸:۰۰ تا ۹:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
               "day1": "دوشنبه",
               "day2": "دوشنبه",
               "examDate": "",
@@ -118,6 +99,25 @@
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
+            },
+            {
+              "name": "بلورشناسی",
+              "prof": "دکتر فتحی",
+              "unitCount": "3",
+              "studentCount": "11",
+              "day1": "یک‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۸:۰۰ تا ۹:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "e3731bfb-decd-4341-822b-4beee5f011cb"
             }
           ],
           "ورودی ۱۴۰۳": [
@@ -354,25 +354,6 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "یک‌شنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": true,
-              "id": "1fda0f29-f0b5-44e3-a336-0cadee2c72d3",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "ریاضی فیزیک ۲",
-              "prof": "دکتر جلیلیان",
-              "studentCount": "44",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
               "day1": "سه‌شنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
@@ -407,6 +388,25 @@
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "unitCount": "3"
+            },
+            {
+              "name": "ریاضی فیزیک ۲",
+              "prof": "دکتر طباطبایی",
+              "unitCount": "3",
+              "studentCount": "44",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "یک‌شنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": true,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "1fda0f29-f0b5-44e3-a336-0cadee2c72d3"
             }
           ],
           "ورودی ۱۴۰۵": [
@@ -2290,6 +2290,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:08:16.230Z",
+  "lastUpdated": "2026-12-25T15:15:25.637Z",
   "version": "7.1.0"
 }
