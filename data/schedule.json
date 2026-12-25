@@ -27,7 +27,7 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
+              "day1": "دوشنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
               "examLocation": "",
@@ -39,7 +39,7 @@
               "name": "فیزیک قطعات نیم‌رسانا",
               "prof": "",
               "studentCount": "",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "unitCount": "3"
             },
@@ -125,25 +125,6 @@
               "class1": "",
               "class2": "",
               "day1": "یک‌شنبه",
-              "day2": "سه‌شنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "bd705b04-88c4-468e-b9c6-fde7caa18c10",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "تقارن و نظریه گروه‌ها",
-              "prof": "",
-              "studentCount": "29",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "time2": "۸:۰۰ تا ۹:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
-              "day1": "یک‌شنبه",
               "day2": "دوشنبه",
               "examDate": "",
               "examLocation": "",
@@ -163,7 +144,7 @@
               "class1": "",
               "class2": "",
               "day1": "دوشنبه",
-              "day2": "سه‌شنبه",
+              "day2": "دوشنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -174,8 +155,8 @@
               "name": "فیزیک حالت جامد ۱",
               "prof": "",
               "studentCount": "27",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "unitCount": "3"
             },
             {
@@ -219,7 +200,7 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "دوشنبه",
+              "day1": "سه‌شنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
               "examLocation": "",
@@ -231,7 +212,7 @@
               "name": "کیهان‌شناسی",
               "prof": "",
               "studentCount": "18",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
             },
@@ -310,6 +291,25 @@
               "time1": "۱۷:۰۰ تا ۱۸:۳۰",
               "time2": "",
               "unitCount": "2"
+            },
+            {
+              "name": "تقارن و نظریه گروه‌ها",
+              "prof": "دکتر واحدی",
+              "unitCount": "3",
+              "studentCount": "29",
+              "day1": "سه‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "7e4e336f-6b65-4b1a-9fa3-c47fad678ff0"
             }
           ],
           "ورودی ۱۴۰۴": [
@@ -425,25 +425,6 @@
               "studentCount": "22",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۸:۰۰ تا ۹:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "سه‌شنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "bd705b04-88c4-468e-b9c6-fde7caa18c10",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "تقارن و نظریه گروه‌ها",
-              "prof": "",
-              "studentCount": "29",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "unitCount": "3"
             }
           ],
@@ -2328,6 +2309,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T12:35:10.126Z",
+  "lastUpdated": "2026-12-25T14:21:49.892Z",
   "version": "7.1.0"
 }
