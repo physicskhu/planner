@@ -388,6 +388,25 @@
               "examTime": "",
               "examLocation": "",
               "id": "1fda0f29-f0b5-44e3-a336-0cadee2c72d3"
+            },
+            {
+              "name": "مکانیک تحلیلی ۲",
+              "prof": "دکتر اله‌یاری",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۸:۰۰ تا ۹:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "15e6c994-e7da-4994-8fdf-f4095dfc7f7d"
             }
           ],
           "ورودی ۱۴۰۵": [
@@ -2345,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:56:12.328Z",
+  "lastUpdated": "2026-12-25T17:22:40.470Z",
   "version": "7.1.0"
 }
