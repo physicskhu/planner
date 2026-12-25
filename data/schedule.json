@@ -326,7 +326,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "ترمودینامیک و مکانیک آماری ۲",
-              "prof": "",
+              "prof": "دکتر رستمی",
               "studentCount": "31",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
@@ -383,7 +383,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "فیزیک لیزر",
-              "prof": "",
+              "prof": "دکتر حیدری",
               "studentCount": "22",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:46:55.430Z",
+  "lastUpdated": "2026-12-25T15:47:56.840Z",
   "version": "7.1.0"
 }
