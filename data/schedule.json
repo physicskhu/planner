@@ -595,6 +595,54 @@
               "examTime": "",
               "examLocation": ""
             }
+          ],
+          "سرویس - فنی و مهندسی (برق)": [
+            {
+              "id": "59a8653e-ebc0-4570-a260-6056c77bdb7d",
+              "name": "فیزیک عمومی ۲",
+              "prof": "دکتر جلیلیان",
+              "unitCount": "3",
+              "studentCount": 0,
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "isService": true,
+              "serviceFaculty": "فنی و مهندسی",
+              "targetGroup": "برق",
+              "day1": "یک‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "یک‌شنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
+          ],
+          "سرویس - فنی و مهندسی (مکانیک)": [
+            {
+              "id": "1c0f22bd-02a3-4c2f-8355-e059da4dba43",
+              "name": "فیزیک عمومی ۲",
+              "prof": "دکتر جلیلیان",
+              "unitCount": "3",
+              "studentCount": 0,
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "isService": true,
+              "serviceFaculty": "فنی و مهندسی",
+              "targetGroup": "مکانیک",
+              "day1": "سه‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
           ]
         }
       },
@@ -2316,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:38:29.982Z",
+  "lastUpdated": "2026-12-25T15:41:14.470Z",
   "version": "7.1.0"
 }
