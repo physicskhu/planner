@@ -307,7 +307,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "برنامه‌نویسی کامپیوتر",
-              "prof": "دکتر عطایی",
+              "prof": "دکتر خوئینی",
               "studentCount": "39",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T17:41:29.029Z",
+  "lastUpdated": "2026-12-25T17:48:05.596Z",
   "version": "7.1.0"
 }
