@@ -18,7 +18,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "فیزیک قطعات نیم‌رسانا",
-              "prof": "",
+              "prof": "دکتر کنجوری",
               "studentCount": "",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
@@ -75,7 +75,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "مواد مغناطیسی",
-              "prof": "",
+              "prof": "دکتر کریمیپور",
               "studentCount": "",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
@@ -94,7 +94,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "گرانش",
-              "prof": "",
+              "prof": "دکتر خسروی",
               "studentCount": "17",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
@@ -210,7 +210,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "برنامه‌نویسی کامپیوتر",
-              "prof": "",
+              "prof": "دکتر عطایی",
               "studentCount": "",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -307,7 +307,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "برنامه‌نویسی کامپیوتر",
-              "prof": "",
+              "prof": "دکتر عطایی",
               "studentCount": "39",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:42:15.175Z",
+  "lastUpdated": "2026-12-25T15:46:55.430Z",
   "version": "7.1.0"
 }
