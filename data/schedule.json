@@ -306,7 +306,7 @@
               "id": "5d605fd9-27b7-42c6-915b-13b474e44058",
               "isFirstTime": false,
               "isLab": false,
-              "name": "برنامه‌نویسی کامپیوتر",
+              "name": "برنامه‌نویسی کامپیوتر-گروه ۱",
               "prof": "دکتر خوئینی",
               "studentCount": "39",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -422,7 +422,7 @@
               "id": "f32ba44f-8506-4792-83fb-0b1411dddf4a",
               "isFirstTime": false,
               "isLab": false,
-              "name": "برنامه‌نویسی کامپیوتر",
+              "name": "برنامه‌نویسی کامپیوتر-گروه ۲",
               "prof": "دکتر عطایی",
               "studentCount": "39",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T17:48:05.596Z",
+  "lastUpdated": "2026-12-25T17:49:16.844Z",
   "version": "7.1.0"
 }
