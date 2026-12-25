@@ -2311,6 +2311,13 @@
     "دکتر واحدی",
     "دکتر اله‌یاری"
   ],
+  "times": [
+    "۸:۰۰ تا ۹:۳۰",
+    "۱۰:۰۰ تا ۱۱:۳۰",
+    "۱۳:۰۰ تا ۱۴:۳۰",
+    "۱۵:۰۰ تا ۱۶:۳۰",
+    "۱۷:۰۰ تا ۱۸:۳۰"
+  ],
   "maxDensity": 10,
   "coefficients": {
     "gradMultiplier": 1.5,
@@ -2319,10 +2326,8 @@
     "exerciseBonus": 0.7
   },
   "security": {
-    "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6",
-    "supervisorPasswordHash": "",
-    "publicPasswordHash": ""
+    "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T08:24:25.165Z",
-  "version": "7.0.6"
+  "lastUpdated": "2026-12-25T10:04:37.481Z",
+  "version": "7.0.7"
 }
