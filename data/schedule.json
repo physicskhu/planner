@@ -143,25 +143,6 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "دوشنبه",
-              "day2": "دوشنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "3a8c1fec-ccad-4fe7-852d-cb5c6d841403",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "فیزیک حالت جامد ۱",
-              "prof": "",
-              "studentCount": "27",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
               "day1": "یک‌شنبه",
               "day2": "دوشنبه",
               "examDate": "",
@@ -238,25 +219,6 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "یک‌شنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": true,
-              "id": "629ce52a-6aa2-4ef0-99a4-d5b51397d213",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "ریاضی فیزیک ۲",
-              "prof": "",
-              "studentCount": "",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
               "day1": "سه‌شنبه",
               "day2": "",
               "examDate": "",
@@ -291,6 +253,44 @@
               "examTime": "",
               "examLocation": "",
               "id": "7e4e336f-6b65-4b1a-9fa3-c47fad678ff0"
+            },
+            {
+              "name": "ریاضی فیزیک ۲",
+              "prof": "دکتر طباطبایی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "یک‌شنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": true,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "629ce52a-6aa2-4ef0-99a4-d5b51397d213"
+            },
+            {
+              "name": "فیزیک حالت جامد ۱",
+              "prof": "دکتر عطایی",
+              "unitCount": "3",
+              "studentCount": "27",
+              "day1": "دوشنبه",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "3a8c1fec-ccad-4fe7-852d-cb5c6d841403"
             }
           ],
           "ورودی ۱۴۰۴": [
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:47:56.840Z",
+  "lastUpdated": "2026-12-25T15:50:11.167Z",
   "version": "7.1.0"
 }
