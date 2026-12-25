@@ -37,7 +37,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "برنامه‌نویسی کامپیوتر",
-              "prof": "دکتر عطایی",
+              "prof": "",
               "studentCount": "",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -94,7 +94,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "گرانش",
-              "prof": "دکتر خسروی",
+              "prof": "دکتر توسلی",
               "studentCount": "17",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
@@ -191,29 +191,10 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "برنامه‌نویسی کامپیوتر",
-              "prof": "دکتر عطایی",
+              "prof": "",
               "studentCount": "",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "دوشنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "48fd5a63-5264-48ae-b333-8197cb038dc6",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "محاسبات عددی",
-              "prof": "",
-              "studentCount": "",
-              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
-              "time2": "۱۷:۰۰ تا ۱۸:۳۰",
               "unitCount": "3"
             },
             {
@@ -237,7 +218,7 @@
             },
             {
               "name": "ریاضی فیزیک ۲",
-              "prof": "دکتر طباطبایی",
+              "prof": "",
               "unitCount": "3",
               "studentCount": "",
               "day1": "یک‌شنبه",
@@ -291,6 +272,25 @@
               "examTime": "",
               "examLocation": "",
               "id": "143be2e6-d6bf-4ef1-834c-ff2e031a96a9"
+            },
+            {
+              "name": "محاسبات عددی",
+              "prof": "دکتر خسروی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۷:۰۰ تا ۱۸:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "48fd5a63-5264-48ae-b333-8197cb038dc6"
             }
           ],
           "ورودی ۱۴۰۴": [
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T17:25:53.555Z",
+  "lastUpdated": "2026-12-25T17:41:29.029Z",
   "version": "7.1.0"
 }
