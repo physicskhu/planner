@@ -335,25 +335,6 @@
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "دوشنبه",
-              "examDate": "",
-              "examLocation": "",
-              "examTime": "",
-              "hasExercise": false,
-              "id": "f43bbe54-726f-41c7-aeb6-0130230e7e5e",
-              "isFirstTime": false,
-              "isLab": false,
-              "name": "محاسبات عددی",
-              "prof": "",
-              "studentCount": "27",
-              "time1": "۸:۰۰ تا ۹:۳۰",
-              "time2": "۸:۰۰ تا ۹:۳۰",
-              "unitCount": "3"
-            },
-            {
-              "class1": "",
-              "class2": "",
               "day1": "سه‌شنبه",
               "day2": "سه‌شنبه",
               "examDate": "",
@@ -2364,6 +2345,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:50:11.167Z",
+  "lastUpdated": "2026-12-25T15:56:12.328Z",
   "version": "7.1.0"
 }
