@@ -18,7 +18,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "بلورشناسی",
-              "prof": "",
+              "prof": "دکتر جلیلیان",
               "studentCount": "11",
               "time1": "۸:۰۰ تا ۹:۳۰",
               "time2": "۸:۰۰ تا ۹:۳۰",
@@ -2328,6 +2328,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T10:05:47.193Z",
+  "lastUpdated": "2026-12-25T10:09:07.234Z",
   "version": "7.0.7"
 }
