@@ -292,10 +292,15 @@ const VIEWER_PASSWORD = 'khu-public-2026';
 const SESSION_FLAG = 'khu_profviewer_ok';
 
 const DAY_ORDER = ['شنبه', 'یکشنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنج‌شنبه', 'جمعه'];
+// نسخه‌ی ۷.۰.۹ — مقایسه‌ی نام روزها بدون نیم‌فاصله (ZWNJ): داده ممکن است
+// «یک‌شنبه» را با نیم‌فاصله داشته باشد ولی ستون جدول «یکشنبه» بدون نیم‌فاصله است
+function normDay(name) {
+    return String(name || '').replace(/\u200c/g, '');
+}
 function dayRank(name) {
-    const norm = String(name || '').replace(/\u200c/g, '');
+    const norm = normDay(name);
     for (let i = 0; i < DAY_ORDER.length; i++) {
-        if (norm === DAY_ORDER[i].replace(/\u200c/g, '')) return i;
+        if (norm === normDay(DAY_ORDER[i])) return i;
     }
     return 99;
 }
@@ -463,10 +468,15 @@ function buildWeekTableHtml(sessions) {
     html += '</tr></thead><tbody>';
 
     const days = DAY_ORDER.slice();
-    sessions.forEach(function (s) { if (days.indexOf(s.day) === -1 && dayRank(s.day) === 99) days.push(s.day); });
+    sessions.forEach(function (s) {
+        if (dayRank(s.day) === 99 && !days.some(function (d) { return normDay(d) === normDay(s.day); })) {
+            days.push(s.day);
+        }
+    });
 
     days.forEach(function (day) {
-        const daySessions = sessions.filter(function (s) { return s.day === day; });
+        // نسخه‌ی ۷.۰.۹ — مقایسه‌ی نرمال‌شده؛ وگرنه «یک‌شنبه»ی نیم‌فاصله‌دار از جدول می‌افتاد
+        const daySessions = sessions.filter(function (s) { return normDay(s.day) === normDay(day); });
         if (!daySessions.length && dayRank(day) === 99) return;
         html += '<tr><th>' + escapeHtml(day) + '</th>';
         cols.forEach(function (t) {
