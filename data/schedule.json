@@ -172,7 +172,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "الکترونیک ۱",
-              "prof": "",
+              "prof": "دکتر خلخالی",
               "studentCount": "28",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -2290,6 +2290,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:32:52.263Z",
+  "lastUpdated": "2026-12-25T15:34:47.462Z",
   "version": "7.1.0"
 }
