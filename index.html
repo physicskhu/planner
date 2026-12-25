@@ -102,7 +102,8 @@ table.week th, table.week td {
 table.week thead th { background: var(--green-700); color: #fff; font-weight: 700; white-space: nowrap; }
 table.week tbody th { background: var(--green-100); color: var(--green-900); font-weight: 700; white-space: nowrap; }
 table.week td { background: #fff; min-width: 130px; }
-table.week td.empty { color: #cbd5d1; font-size: .8rem; }
+/* نسخه‌ی ۷.۰.۷ — خانه‌های بدون کلاس: خالی با پس‌زمینه‌ی خیلی ملایم */
+table.week td.empty { background: #f5faf7; }
 .course-line { margin-bottom: 6px; }
 .course-line:last-child { margin-bottom: 0; }
 .course-line .cname { font-weight: 700; color: var(--green-900); display: block; }
@@ -268,6 +269,18 @@ function timeSortKey(t) {
 
 let DATA = null;
 
+// نسخه‌ی ۷.۰.۷ — نمایش تاریخ بروزرسانی به فارسی/شمسی و به وقت ایران
+// (به‌جای رشته‌ی خام ISO مثل 2026-12-25T08:07:27.643Z)
+function formatFaDate(iso) {
+    try {
+        const d = new Date(iso);
+        if (isNaN(d.getTime())) return String(iso);
+        return d.toLocaleString('fa-IR', { dateStyle: 'full', timeStyle: 'short', timeZone: 'Asia/Tehran' });
+    } catch (e) {
+        return String(iso);
+    }
+}
+
 // ---------- رمز ----------
 function initGate() {
     if (localStorage.getItem(SESSION_FLAG) === '1') {
@@ -387,13 +400,14 @@ function renderAll() {
             if (!isNaN(u)) units += u;
         }
     });
-    const updated = DATA.lastUpdated ? String(DATA.lastUpdated) : '—';
+    const updatedRaw = DATA.lastUpdated ? String(DATA.lastUpdated) : '';
+    const updatedFa = updatedRaw ? formatFaDate(updatedRaw) : '—';
 
     summary.innerHTML =
         '<span>استاد: <b>' + escapeHtml(profName) + '</b></span>' +
         '<span>تعداد درس: <b>' + Object.keys(courseIds).length + '</b></span>' +
         '<span>جمع واحد: <b>' + units + '</b></span>' +
-        '<span>آخرین بروزرسانی: <b>' + escapeHtml(updated) + '</b></span>';
+        '<span title="' + escapeHtml(updatedRaw) + '">آخرین بروزرسانی: <b>' + escapeHtml(updatedFa) + '</b></span>';
 
     if (!sessions.length) {
         area.innerHTML = '<div class="empty-box">برنامه‌ای برای این استاد در این نیم‌سال ثبت نشده است.</div>';
@@ -401,13 +415,19 @@ function renderAll() {
         return;
     }
 
-    // ستون‌ها = ساعات distinct؛ ردیف‌ها = روزها
-    const times = [];
-    sessions.forEach(function (s) { if (times.indexOf(s.time) === -1) times.push(s.time); });
-    times.sort(function (a, b) { return timeSortKey(a) - timeSortKey(b); });
+    // نسخه‌ی ۷.۰.۷ — ستون‌ها = «همه‌ی» ساعات رسمی دانشکده (از داده‌ی منتشرشده)
+    // + هر ساعت سفارشی که در کلاس‌های همین استاد استفاده شده باشد.
+    // خانه‌هایی که کلاس ندارند خالی می‌مانند (با پس‌زمینه‌ی ملایم).
+    const cols = [];
+    const baseTimes = Array.isArray(DATA.times) ? DATA.times.slice() : [];
+    baseTimes.forEach(function (t) {
+        if (t && cols.indexOf(t) === -1) cols.push(t);
+    });
+    sessions.forEach(function (s) { if (cols.indexOf(s.time) === -1) cols.push(s.time); });
+    cols.sort(function (a, b) { return timeSortKey(a) - timeSortKey(b); });
 
     let html = '<div class="table-wrap"><table class="week"><thead><tr><th>روز / ساعت</th>';
-    times.forEach(function (t) { html += '<th>' + escapeHtml(t) + '</th>'; });
+    cols.forEach(function (t) { html += '<th>' + escapeHtml(t) + '</th>'; });
     html += '</tr></thead><tbody>';
 
     const days = DAY_ORDER.slice();
@@ -417,10 +437,10 @@ function renderAll() {
         const daySessions = sessions.filter(function (s) { return s.day === day; });
         if (!daySessions.length && dayRank(day) === 99) return;
         html += '<tr><th>' + escapeHtml(day) + '</th>';
-        times.forEach(function (t) {
+        cols.forEach(function (t) {
             const cell = daySessions.filter(function (s) { return s.time === t; });
             if (!cell.length) {
-                html += '<td class="empty">—</td>';
+                html += '<td class="empty"></td>';
                 return;
             }
             html += '<td>';
