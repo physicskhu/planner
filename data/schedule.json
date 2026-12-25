@@ -423,7 +423,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "برنامه‌نویسی کامپیوتر",
-              "prof": "",
+              "prof": "دکتر عطایی",
               "studentCount": "39",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
@@ -442,7 +442,7 @@
               "isFirstTime": false,
               "isLab": false,
               "name": "فیزیک پایه ۱",
-              "prof": "",
+              "prof": "دکتر مهاجر",
               "studentCount": "34",
               "time1": "۸:۰۰ تا ۹:۳۰",
               "time2": "۸:۰۰ تا ۹:۳۰",
@@ -2364,6 +2364,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-25T15:41:14.470Z",
+  "lastUpdated": "2026-12-25T15:42:15.175Z",
   "version": "7.1.0"
 }
