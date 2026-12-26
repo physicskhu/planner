@@ -749,6 +749,25 @@
               "examTime": "",
               "examLocation": "",
               "id": "ec37d747-ced0-4c3e-8a2d-0fae4f06b738"
+            },
+            {
+              "name": "موضوعات ويژه ۱ ارشد",
+              "prof": "دکتر خوئینی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "c8d2eec5-4663-4185-825e-6ab420bdc9f4"
             }
           ],
           "نانو ورودی ۱۴۰۴": [],
@@ -773,6 +792,44 @@
               "examTime": "",
               "examLocation": "",
               "id": "b35f2745-f84c-464b-8d3b-f50a09728eaa"
+            },
+            {
+              "name": "موضوعات ویژه ۲",
+              "prof": "دکتر توسلی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "d509a065-20ad-46ad-a06f-dd3813aa712e"
+            },
+            {
+              "name": "موضوعات ويژه ۱ ارشد",
+              "prof": "دکتر خوئینی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "4719bb84-2950-4519-be4f-578bb56473bb"
             }
           ],
           "پلاسما ورودی ۱۴۰۴": [],
@@ -2734,6 +2791,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-26T15:39:31.884Z",
+  "lastUpdated": "2026-12-26T16:05:08.973Z",
   "version": "7.1.1"
 }
