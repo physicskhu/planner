@@ -592,87 +592,7 @@
           "گرانش ورودی ۱۴۰۵": []
         },
         "سرویسی": {
-          "سرویس - فنی و مهندسی": [
-            {
-              "id": "aa9e183f-7d73-4776-b331-5eeb55563c5d",
-              "name": "فیزیک الکترونیک",
-              "prof": "دکتر خلخالی",
-              "unitCount": "3",
-              "studentCount": 0,
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "isService": true,
-              "serviceFaculty": "فنی و مهندسی",
-              "targetGroup": "",
-              "day1": "یک‌شنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class2": "",
-              "examDate": "",
-              "examTime": "",
-              "examLocation": ""
-            },
-            {
-              "name": "فیزیک عمومی ۱",
-              "prof": "دکتر اله‌یاری",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "یک‌شنبه",
-              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
-              "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "14a06e3d-9c33-4555-b0cf-c0f95b908623"
-            },
-            {
-              "name": "فیزیک عمومی ۲ کامپیوتر",
-              "prof": "دکتر اکبری",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "یک‌شنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "731727bb-ff67-431d-aca4-bf261fc455e7"
-            },
-            {
-              "name": "فیزیک عمومی ۱",
-              "prof": "دکتر کریمیپور",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "دوشنبه",
-              "time1": "۸:۰۰ تا ۹:۳۰",
-              "class1": "",
-              "day2": "سه‌شنبه",
-              "time2": "۸:۰۰ تا ۹:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "95c85c70-b503-4274-adbd-799b0f3be07c"
-            }
-          ],
+          "سرویس - فنی و مهندسی": [],
           "سرویس - فنی و مهندسی (برق)": [
             {
               "id": "59a8653e-ebc0-4570-a260-6056c77bdb7d",
@@ -714,6 +634,28 @@
               "examTime": "",
               "examLocation": "",
               "id": "aa9e183f-7d73-4776-b331-5eeb55563c5d"
+            },
+            {
+              "id": "6deb506c-fa24-412e-b328-58ef4ece8560",
+              "name": "فیزیک الکترونیک",
+              "prof": "دکتر خلخالی",
+              "unitCount": "3",
+              "studentCount": 0,
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "isService": true,
+              "serviceFaculty": "فنی و مهندسی",
+              "targetGroup": "برق",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
             }
           ],
           "سرویس - فنی و مهندسی (مکانیک)": [
@@ -734,6 +676,54 @@
               "class1": "",
               "day2": "سه‌شنبه",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
+          ],
+          "سرویس - فنی و مهندسی (مشترک)": [
+            {
+              "id": "c6c2b1ec-5a4a-4ccd-a16e-e51c97cbec7b",
+              "name": "فیزیک عمومی ۱",
+              "prof": "دکتر کریمیپور",
+              "unitCount": "3",
+              "studentCount": 0,
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "isService": true,
+              "serviceFaculty": "فنی و مهندسی",
+              "targetGroup": "مشترک",
+              "day1": "دوشنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۸:۰۰ تا ۹:۳۰",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
+          ],
+          "سرویس - فنی و مهندسی (کامپیوتر)": [
+            {
+              "id": "6d0a542f-8de8-4fee-b72a-7c44dea8ad05",
+              "name": "فیزیک عمومی ۲",
+              "prof": "",
+              "unitCount": "3",
+              "studentCount": 0,
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "isService": true,
+              "serviceFaculty": "فنی و مهندسی",
+              "targetGroup": "کامپیوتر",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "class2": "",
               "examDate": "",
               "examTime": "",
@@ -857,11 +847,6 @@
         },
         {
           "faculty": "فنی و مهندسی",
-          "id": "default_4",
-          "name": "مواد"
-        },
-        {
-          "faculty": "فنی و مهندسی",
           "id": "default_5",
           "name": "کامپیوتر"
         },
@@ -884,6 +869,16 @@
           "faculty": "ریاضی",
           "id": "default_9",
           "name": "ریاضی"
+        },
+        {
+          "name": "مشترک",
+          "faculty": "فنی و مهندسی",
+          "id": "81ac62d5-c9ba-41ec-9c67-a9a3fec39af5"
+        },
+        {
+          "name": "علوم کامپیوتر",
+          "faculty": "ریاضی",
+          "id": "3bb53792-164b-4300-8424-0553af232f42"
         }
       ],
       "coursesDatabase": [
@@ -2460,6 +2455,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-26T13:18:59.731Z",
+  "lastUpdated": "2026-12-26T13:31:48.395Z",
   "version": "7.1.1"
 }
