@@ -548,7 +548,27 @@
         },
         "کارشناسی ارشد": {
           "اپتیک ورودی ۱۴۰۴": [],
-          "اپتیک ورودی ۱۴۰۵": [],
+          "اپتیک ورودی ۱۴۰۵": [
+            {
+              "name": "اپتیک کوانتومی",
+              "prof": "دکتر جهان‌پناه",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "8660575a-090e-4f8d-abc8-2cf594c09722"
+            }
+          ],
           "جامد ورودی ۱۴۰۴": [],
           "جامد ورودی ۱۴۰۵": [
             {
@@ -588,15 +608,15 @@
           "جامد ورودی ۱۴۰۵": [],
           "اپتیک ورودی ۱۴۰۵": [
             {
-              "name": "اپتیک کوانتومی",
-              "prof": "دکتر جهان‌پناه",
+              "name": "اپتیک غیر خطی",
+              "prof": "دکتر سلمانی",
               "unitCount": "3",
               "studentCount": "",
               "day1": "یک‌شنبه",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "day2": "یک‌شنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "class2": "",
               "hasExercise": false,
               "isLab": false,
@@ -604,7 +624,26 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "f0ac3633-1b7d-44aa-80d9-4f87f72d39d8"
+              "id": "9369d9be-a751-45d3-9dbe-c5956274bc7c"
+            },
+            {
+              "name": "طیف‌سنجی لیزری",
+              "prof": "دکتر سلمانی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "88ed2a62-16c3-4579-ad79-aec3f8a6f749"
             }
           ],
           "پلاسما ۱۴۰۵": [],
@@ -899,6 +938,11 @@
           "name": "علوم کامپیوتر",
           "faculty": "ریاضی",
           "id": "3bb53792-164b-4300-8424-0553af232f42"
+        },
+        {
+          "id": "default_zltnro4z8",
+          "name": "مواد",
+          "faculty": "فنی و مهندسی"
         }
       ],
       "coursesDatabase": [
@@ -2475,6 +2519,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-26T14:08:03.656Z",
+  "lastUpdated": "2026-12-26T14:16:26.490Z",
   "version": "7.1.1"
 }
