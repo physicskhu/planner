@@ -550,7 +550,27 @@
           "اپتیک ورودی ۱۴۰۴": [],
           "اپتیک ورودی ۱۴۰۵": [],
           "جامد ورودی ۱۴۰۴": [],
-          "جامد ورودی ۱۴۰۵": [],
+          "جامد ورودی ۱۴۰۵": [
+            {
+              "name": "حالت جامد پیشرفته ۲",
+              "prof": "دکتر خلخالی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۸:۰۰ تا ۹:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "ab6ef117-cc77-472f-ab30-58b5c3c9bae9"
+            }
+          ],
           "فوتونیک ورودی ۱۴۰۴": [],
           "فوتونیک ورودی ۱۴۰۵": [],
           "کوانتوم ورودی ۱۴۰۴": [],
@@ -594,6 +614,63 @@
               "examDate": "",
               "examTime": "",
               "examLocation": ""
+            },
+            {
+              "name": "فیزیک عمومی ۱",
+              "prof": "دکتر اله‌یاری",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "14a06e3d-9c33-4555-b0cf-c0f95b908623"
+            },
+            {
+              "name": "فیزیک عمومی ۲ کامپیوتر",
+              "prof": "دکتر اکبری",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "731727bb-ff67-431d-aca4-bf261fc455e7"
+            },
+            {
+              "name": "فیزیک عمومی ۱",
+              "prof": "دکتر کریمیپور",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۸:۰۰ تا ۹:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "95c85c70-b503-4274-adbd-799b0f3be07c"
             }
           ],
           "سرویس - فنی و مهندسی (برق)": [
@@ -618,6 +695,25 @@
               "examDate": "",
               "examTime": "",
               "examLocation": ""
+            },
+            {
+              "name": "فیزیک الکترونیک",
+              "prof": "دکتر خلخالی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "aa9e183f-7d73-4776-b331-5eeb55563c5d"
             }
           ],
           "سرویس - فنی و مهندسی (مکانیک)": [
@@ -2364,6 +2460,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-26T12:48:26.904Z",
+  "lastUpdated": "2026-12-26T13:18:59.731Z",
   "version": "7.1.1"
 }
