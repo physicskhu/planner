@@ -288,7 +288,7 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18
 <script>
 'use strict';
 // رمز ورود — همان رمز عمومی سامانه‌ی برنامه‌ریزی درسی
-const VIEWER_PASSWORD = 'Physics@2026';
+const VIEWER_PASSWORD = 'khu-public-2026';
 const SESSION_FLAG = 'khu_profviewer_ok';
 
 const DAY_ORDER = ['شنبه', 'یکشنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنج‌شنبه', 'جمعه'];
@@ -486,11 +486,40 @@ function buildWeekTableHtml(sessions) {
                 return;
             }
             html += '<td>';
-            cell.forEach(function (s) {
-                const labTag = s.course.isLab ? ' (آزمایشگاه)' : '';
+            // نسخه‌ی ۷.۱.۱ — در نمای استادان، گروه‌های هم‌زمانِ یک درس در «یک» خط ادغام
+            // می‌شوند (مثل جدول برنامه‌ی استادان در برنامه‌ی اصلی) تا جدول شلوغ نشود؛
+            // مثلاً: «کارشناسی — ورودی ۱۴۰۳، ورودی ۱۴۰۴ | کلاس ...»
+            let merged = null;
+            if (currentView === 'profs') {
+                merged = [];
+                cell.forEach(function (s) {
+                    const key = (s.course.name || 'بدون نام') + '|' + (s.level || '');
+                    let m = null;
+                    for (let i = 0; i < merged.length; i++) {
+                        if (merged[i].key === key) { m = merged[i]; break; }
+                    }
+                    if (!m) { m = { key: key, sessions: [] }; merged.push(m); }
+                    m.sessions.push(s);
+                });
+            }
+            const lines = merged || cell.map(function (s) { return { sessions: [s] }; });
+            lines.forEach(function (m) {
+                const s0 = m.sessions[0];
+                const labTag = m.sessions.some(function (x) { return x.course.isLab; }) ? ' (آزمایشگاه)' : '';
+                let meta;
+                if (merged) {
+                    const groups = [];
+                    m.sessions.forEach(function (x) { if (groups.indexOf(x.group) === -1) groups.push(x.group); });
+                    const clss = [];
+                    m.sessions.forEach(function (x) { if (x.cls && clss.indexOf(x.cls) === -1) clss.push(x.cls); });
+                    meta = escapeHtml(s0.level || '') + ' — ' + escapeHtml(groups.join('، ')) +
+                        ' | کلاس ' + escapeHtml(clss.length ? clss.join('، ') : '—');
+                } else {
+                    meta = cellMetaHtml(s0);
+                }
                 html += '<div class="course-line">' +
-                    '<span class="cname">' + escapeHtml(s.course.name || 'بدون نام') + labTag + '</span>' +
-                    '<span class="cmeta">' + cellMetaHtml(s) + '</span>' +
+                    '<span class="cname">' + escapeHtml(s0.course.name || 'بدون نام') + labTag + '</span>' +
+                    '<span class="cmeta">' + meta + '</span>' +
                     '</div>';
             });
             html += '</td>';
