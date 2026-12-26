@@ -730,11 +730,51 @@
           "کوانتوم ورودی ۱۴۰۴": [],
           "کوانتوم ورودی ۱۴۰۵": [],
           "گرانش ورودی ۱۴۰۴": [],
-          "گرانش ورودی ۱۴۰۵": [],
+          "گرانش ورودی ۱۴۰۵": [
+            {
+              "name": "نظریه‌ی میدان",
+              "prof": "دکتر واحدی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "ec37d747-ced0-4c3e-8a2d-0fae4f06b738"
+            }
+          ],
           "نانو ورودی ۱۴۰۴": [],
           "نانو ورودی ۱۴۰۵": [],
           "نجوم ورودی ۱۴۰۴": [],
-          "نجوم ورودی ۱۴۰۵": [],
+          "نجوم ورودی ۱۴۰۵": [
+            {
+              "name": "اخترفیزیک و کیهان شناسی رصدی",
+              "prof": "دکتر مؤمنی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "b35f2745-f84c-464b-8d3b-f50a09728eaa"
+            }
+          ],
           "پلاسما ورودی ۱۴۰۴": [],
           "پلاسما ورودی ۱۴۰۵": []
         },
@@ -782,7 +822,46 @@
           ],
           "پلاسما ۱۴۰۵": [],
           "پلاسمای پزشکی ۱۴۰۵": [],
-          "گرانش ورودی ۱۴۰۵": []
+          "گرانش ورودی ۱۴۰۵": [
+            {
+              "name": "موضوعات ویژه ۱",
+              "prof": "دکتر واحدی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "0a137b59-8ad2-4736-b0a7-c3318b841579"
+            },
+            {
+              "name": "امواج گرانشی",
+              "prof": "دکتر اله‌یاری",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "یک‌شنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "f5a55e63-9a9b-4269-b414-b81e06021863"
+            }
+          ]
         },
         "سرویسی": {
           "سرویس - فنی و مهندسی": [],
@@ -2655,6 +2734,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-26T14:54:52.244Z",
+  "lastUpdated": "2026-12-26T15:32:13.716Z",
   "version": "7.1.1"
 }
