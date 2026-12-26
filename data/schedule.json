@@ -737,7 +737,7 @@
               "unitCount": "3",
               "studentCount": "",
               "day1": "دوشنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time1": "۸:۰۰ تا ۹:۳۰",
               "class1": "",
               "day2": "سه‌شنبه",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
@@ -824,25 +824,6 @@
           "پلاسمای پزشکی ۱۴۰۵": [],
           "گرانش ورودی ۱۴۰۵": [
             {
-              "name": "موضوعات ویژه ۱",
-              "prof": "دکتر واحدی",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "دوشنبه",
-              "time1": "۸:۰۰ تا ۹:۳۰",
-              "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "0a137b59-8ad2-4736-b0a7-c3318b841579"
-            },
-            {
               "name": "امواج گرانشی",
               "prof": "دکتر اله‌یاری",
               "unitCount": "3",
@@ -860,6 +841,25 @@
               "examTime": "",
               "examLocation": "",
               "id": "f5a55e63-9a9b-4269-b414-b81e06021863"
+            },
+            {
+              "name": "موضوعات ویژه ۱",
+              "prof": "دکتر واحدی",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "0a137b59-8ad2-4736-b0a7-c3318b841579"
             }
           ]
         },
@@ -2734,6 +2734,6 @@
   "security": {
     "adminPasswordHash": "85e13204040348728422dc11131243f671ea02304fc5e6a5863af757625c47d6"
   },
-  "lastUpdated": "2026-12-26T15:32:13.716Z",
+  "lastUpdated": "2026-12-26T15:39:31.884Z",
   "version": "7.1.1"
 }
