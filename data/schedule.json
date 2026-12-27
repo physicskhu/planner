@@ -1347,26 +1347,23 @@
               "examLocation": ""
             },
             {
-              "id": "49c881f9-d617-474d-9bbb-800b8c0fd016",
               "name": "فیزیک عمومی ۲",
-              "prof": "",
+              "prof": "دکتر فتحی",
               "unitCount": "3",
-              "studentCount": 0,
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "isService": true,
-              "serviceFaculty": "فنی و مهندسی",
-              "targetGroup": "برق",
+              "studentCount": "",
               "day1": "شنبه",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "class1": "",
               "day2": "دوشنبه",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
               "examDate": "",
               "examTime": "",
-              "examLocation": ""
+              "examLocation": "",
+              "id": "49c881f9-d617-474d-9bbb-800b8c0fd016"
             }
           ],
           "سرویس - فنی و مهندسی (مکانیک)": [
@@ -3191,6 +3188,6 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2026-12-27T08:54:12.280Z",
+  "lastUpdated": "2026-12-27T09:06:17.958Z",
   "version": "7.2.5"
 }
