@@ -1351,7 +1351,7 @@
               "prof": "دکتر فتحی",
               "unitCount": "3",
               "studentCount": "",
-              "day1": "شنبه",
+              "day1": "یک‌شنبه",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "class1": "",
               "day2": "دوشنبه",
@@ -3188,6 +3188,6 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2026-12-27T09:06:17.958Z",
+  "lastUpdated": "2026-12-27T09:08:18.862Z",
   "version": "7.2.5"
 }
