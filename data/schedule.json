@@ -836,7 +836,7 @@
             },
             {
               "name": "سمینار",
-              "prof": "دکتر حیدری",
+              "prof": "دکتر غضیانی",
               "unitCount": "3",
               "studentCount": "",
               "day1": "سه‌شنبه",
@@ -955,25 +955,6 @@
               "id": "5f3fbc83-ec41-4aa7-8fcc-60c14588ae1f"
             },
             {
-              "name": "بیوفوتونیک ۲",
-              "prof": "دکتر حیدری",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "دوشنبه",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class1": "",
-              "day2": "سه‌شنبه",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "3941f0b1-c9eb-43e4-b77b-190f986b0fc0"
-            },
-            {
               "name": "اپتیک غیر خطی ارشد",
               "prof": "دکتر غضیانی",
               "unitCount": "3",
@@ -994,7 +975,7 @@
             },
             {
               "name": "سمینار",
-              "prof": "دکتر حیدری",
+              "prof": "دکتر غضیانی",
               "unitCount": "3",
               "studentCount": "",
               "day1": "سه‌شنبه",
@@ -1010,6 +991,25 @@
               "examTime": "",
               "examLocation": "",
               "id": "fc9e4d66-fc15-4c3f-b8af-2407b06172fd"
+            },
+            {
+              "name": "بیوفوتونیک ۲",
+              "prof": "دکتر حیدری",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "3941f0b1-c9eb-43e4-b77b-190f986b0fc0"
             }
           ],
           "کوانتوم ورودی ۱۴۰۴": [],
@@ -1325,25 +1325,6 @@
           "سرویس - فنی و مهندسی": [],
           "سرویس - فنی و مهندسی (برق)": [
             {
-              "name": "فیزیک الکترونیک",
-              "prof": "دکتر خلخالی",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "یک‌شنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "aa9e183f-7d73-4776-b331-5eeb55563c5d"
-            },
-            {
               "id": "6deb506c-fa24-412e-b328-58ef4ece8560",
               "name": "فیزیک الکترونیک",
               "prof": "دکتر خلخالی",
@@ -1409,9 +1390,9 @@
               "id": "1c0f22bd-02a3-4c2f-8355-e059da4dba43"
             },
             {
-              "id": "938fbdb4-e115-4e46-9370-39d695f455e7",
+              "id": "88746915-f889-4080-896b-b6b18211633c",
               "name": "فیزیک عمومی ۲",
-              "prof": "",
+              "prof": "دکتر حیدری",
               "unitCount": "3",
               "studentCount": 0,
               "hasExercise": false,
@@ -1420,10 +1401,10 @@
               "isService": true,
               "serviceFaculty": "فنی و مهندسی",
               "targetGroup": "مکانیک",
-              "day1": "شنبه",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "day1": "یک‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
               "class1": "",
-              "day2": "چهارشنبه",
+              "day2": "یک‌شنبه",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
               "class2": "",
               "examDate": "",
@@ -3210,6 +3191,6 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2026-12-27T08:34:39.032Z",
+  "lastUpdated": "2026-12-27T08:54:12.280Z",
   "version": "7.2.5"
 }
