@@ -48,11 +48,11 @@
               "prof": "دکتر فتحی",
               "unitCount": "3",
               "studentCount": "",
-              "day1": "یک‌شنبه",
-              "time1": "۸:۰۰ تا ۹:۳۰",
+              "day1": "سه‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۸:۰۰ تا ۹:۳۰",
+              "day2": "سه‌شنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "class2": "",
               "hasExercise": false,
               "isLab": false,
@@ -280,17 +280,20 @@
               "studentCount": "",
               "day1": "یک‌شنبه",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
+              "class1": "آزمایشگاه اپتیک",
               "day2": "یک‌شنبه",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class2": "",
+              "class2": "آزمایشگاه اپتیک",
               "hasExercise": false,
-              "isLab": false,
+              "isLab": true,
               "isFirstTime": false,
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "6ec07df4-24de-4007-b9ac-6e207c660e9a"
+              "id": "6ec07df4-24de-4007-b9ac-6e207c660e9a",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
               "name": "محاسبات عددی",
@@ -312,28 +315,6 @@
               "id": "48fd5a63-5264-48ae-b333-8197cb038dc6"
             },
             {
-              "name": "کارگاه الکتروتکنیک گروه ۳",
-              "prof": "دکتر اکبری",
-              "unitCount": "1",
-              "studentCount": "",
-              "day1": "سه‌شنبه",
-              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
-              "class1": "کارگاه الکتروتکنیک",
-              "day2": "",
-              "time2": "",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": true,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "isService": false,
-              "serviceFaculty": "",
-              "targetGroup": "",
-              "id": "df05356b-1333-4810-9be8-64705ae01066"
-            },
-            {
               "name": "کارگاه الکتروتکنیک گروه ۱",
               "prof": "دکتر اکبری",
               "unitCount": "1",
@@ -353,7 +334,7 @@
               "isService": false,
               "serviceFaculty": "",
               "targetGroup": "",
-              "id": "d4f34e2a-8b14-46e5-b9c4-d670e1db7d33"
+              "id": "48d64f21-e87e-4986-8132-1cd6cccec938"
             },
             {
               "name": "کارگاه الکتروتکنیک گروه ۲",
@@ -375,15 +356,37 @@
               "isService": false,
               "serviceFaculty": "",
               "targetGroup": "",
-              "id": "354ccb22-560b-403c-a1b4-0afdc114cac8"
+              "id": "3bf205d3-cd70-41ad-8841-7630343bc1a8"
+            },
+            {
+              "name": "کارگاه الکتروتکنیک گروه ۳",
+              "prof": "دکتر اکبری",
+              "unitCount": "1",
+              "studentCount": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
+              "class1": "کارگاه الکتروتکنیک",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": "",
+              "id": "20d4277e-3f97-4f2d-b5f5-3005671421dd"
             }
           ],
           "ورودی ۱۴۰۴": [
             {
               "class1": "",
               "class2": "",
-              "day1": "یک‌شنبه",
-              "day2": "دوشنبه",
+              "day1": "سه‌شنبه",
+              "day2": "سه‌شنبه",
               "examDate": "",
               "examLocation": "",
               "examTime": "",
@@ -395,8 +398,11 @@
               "prof": "دکتر خوئینی",
               "studentCount": "",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
-              "unitCount": "3"
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "unitCount": "3",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
               "name": "ریاضی فیزیک ۲",
@@ -404,9 +410,9 @@
               "unitCount": "3",
               "studentCount": "",
               "day1": "یک‌شنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "class1": "",
-              "day2": "یک‌شنبه",
+              "day2": "سه‌شنبه",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
               "class2": "",
               "hasExercise": true,
@@ -415,7 +421,10 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "1fda0f29-f0b5-44e3-a336-0cadee2c72d3"
+              "id": "1fda0f29-f0b5-44e3-a336-0cadee2c72d3",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
               "name": "مکانیک تحلیلی ۲ گروه ا-۲۵ نفر",
@@ -456,34 +465,15 @@
               "id": "3fdac732-0905-47d6-9988-bd8b402d93ab"
             },
             {
-              "name": "ترمودینامیک و مکانیک آماری ۲ گروه۱ - ۲۵ نفر",
-              "prof": "دکتر رستمی",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "سه‌شنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
-              "day2": "سه‌شنبه",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class2": "",
-              "hasExercise": true,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "1dd84dff-5ed2-46ba-8ac4-096d699c800a"
-            },
-            {
-              "name": "ترمودینامیک و مکانیک آماری ۲ گروه ۲-۲۵ نفر",
+              "name": "ترمودینامیک و مکانیک آماری ۲",
               "prof": "دکتر رستمی",
               "unitCount": "3",
               "studentCount": "",
               "day1": "دوشنبه",
               "time1": "۸:۰۰ تا ۹:۳۰",
               "class1": "",
-              "day2": "سه‌شنبه",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "day2": "یک‌شنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "class2": "",
               "hasExercise": true,
               "isLab": false,
@@ -491,36 +481,20 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "aa8ece14-9502-46a1-bd38-b00cbb6e4e3e"
-            },
-            {
-              "name": "الکترومغناطیس ۱ گزوه ۲-۲۵ نفر",
-              "prof": "دکتر کنجوری",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "سه‌شنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
-              "day2": "سه‌شنبه",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class2": "",
-              "hasExercise": true,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "0a0a3cc7-6420-427d-b7e5-8c8d045deda8"
+              "id": "1dd84dff-5ed2-46ba-8ac4-096d699c800a",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
               "name": "الکترومغناطیس ۱ گروه ۱- ۲۵ نفر",
               "prof": "دکتر کنجوری",
               "unitCount": "3",
               "studentCount": "",
-              "day1": "دوشنبه",
-              "time1": "۸:۰۰ تا ۹:۳۰",
+              "day1": "یک‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "class1": "",
-              "day2": "سه‌شنبه",
+              "day2": "دوشنبه",
               "time2": "۱۰:۰۰ تا ۱۱:۳۰",
               "class2": "",
               "hasExercise": true,
@@ -529,10 +503,32 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "fbbe103f-cb1c-43bb-bb29-b9e597477a68"
+              "id": "fbbe103f-cb1c-43bb-bb29-b9e597477a68",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
-              "name": "آزمایشگاه فیزیک پایه ۳",
+              "name": "آزمایشگاه فیزیک پایه ۴",
+              "prof": "دکتر اکبری",
+              "unitCount": "2",
+              "studentCount": "",
+              "day1": "دوشنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "0d0b6afb-be63-40cb-929b-6f8c84d6dd0e"
+            },
+            {
+              "name": "آزمایشگاه فیزیک پایه ۳-گروه ۱",
               "prof": "دکتر غضیانی",
               "unitCount": "1",
               "studentCount": "",
@@ -548,10 +544,13 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "94f5a11e-3cdf-48e2-b216-ee724d45a20d"
+              "id": "94f5a11e-3cdf-48e2-b216-ee724d45a20d",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
-              "name": "آزمایشگاه فیزیک پایه ۳",
+              "name": "آزمایشگاه فیزیک پایه ۳-گروه ۲",
               "prof": "دکتر غضیانی",
               "unitCount": "1",
               "studentCount": "",
@@ -567,29 +566,10 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "8274bcc4-6623-46c7-bb4a-6f9c52d559c9"
-            },
-            {
-              "name": "آزمایشگاه فیزیک پایه ۴",
-              "prof": "دکتر اکبری",
-              "unitCount": "2",
-              "studentCount": "",
-              "day1": "دوشنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "آزمایشگاه فیزیک پایه ۴",
-              "day2": "دوشنبه",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class2": "آزمایشگاه فیزیک پایه ۴",
-              "hasExercise": false,
-              "isLab": true,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
+              "id": "8274bcc4-6623-46c7-bb4a-6f9c52d559c9",
               "isService": false,
               "serviceFaculty": "",
-              "targetGroup": "",
-              "id": "f82af47c-6710-4a5d-86cd-7a01f10339fd"
+              "targetGroup": ""
             }
           ],
           "ورودی ۱۴۰۵": [
@@ -803,13 +783,13 @@
               "id": "8af33988-db0d-478b-8e2a-16a359796ae2"
             },
             {
-              "name": "آزمایشگاه فیزیک پایه ۱-روزانه",
+              "name": "آزمایشگاه فیزیک پایه ۱-شبانه",
               "prof": "دکتر جلیلیان",
               "unitCount": "1",
               "studentCount": "",
               "day1": "دوشنبه",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class1": "",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
               "day2": "",
               "time2": "",
               "class2": "",
@@ -819,28 +799,32 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "4577f2a6-3010-4f99-bcf2-d9c167c8993f"
-            },
-            {
-              "id": "7a7fda11-ac6e-457a-9b0a-78e5556edd80",
-              "name": "آزمایشگاه فیزیک پایه ۱",
-              "prof": "دکتر جلیلیان",
-              "unitCount": "1",
-              "studentCount": 16,
-              "hasExercise": false,
-              "isLab": true,
-              "isFirstTime": false,
+              "id": "8467653f-4a0e-4b41-b795-b2e22612f80a",
               "isService": false,
               "serviceFaculty": "",
+              "targetGroup": ""
+            },
+            {
+              "name": "آزمایشگاه فیزیک پایه ۱-روزانه",
+              "prof": "دکتر جلیلیان",
+              "unitCount": "1",
+              "studentCount": "",
               "day1": "دوشنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "class1": "آزمایشگاه فیزیک پایه ۱",
               "day2": "",
               "time2": "",
               "class2": "",
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
               "examDate": "",
               "examTime": "",
-              "examLocation": ""
+              "examLocation": "",
+              "id": "4577f2a6-3010-4f99-bcf2-d9c167c8993f",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             }
           ],
           "ورودی ۱۴۰۱": []
@@ -972,39 +956,39 @@
               "studentCount": "",
               "day1": "دوشنبه",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
-              "class1": "",
+              "class1": "آزمایشگاه حالت جامد ۱",
               "day2": "دوشنبه",
               "time2": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class2": "",
+              "class2": "آزمایشگاه حالت جامد ۱",
               "hasExercise": false,
-              "isLab": false,
+              "isLab": true,
               "isFirstTime": false,
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "f64d6b2c-67ae-4ee0-8859-46d4beb0d8c8"
-            },
-            {
-              "name": "خواص مغناطیسی مواد",
-              "prof": "دکتر فتحی",
-              "unitCount": "3",
-              "studentCount": "",
-              "day1": "یک‌شنبه",
-              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
-              "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
-              "class2": "",
-              "hasExercise": false,
-              "isLab": false,
-              "isFirstTime": false,
-              "examDate": "",
-              "examTime": "",
-              "examLocation": "",
-              "id": "b2a959de-0471-4961-ad12-bbf32ae03bfa",
+              "id": "f64d6b2c-67ae-4ee0-8859-46d4beb0d8c8",
               "isService": false,
               "serviceFaculty": "",
               "targetGroup": ""
+            },
+            {
+              "name": "خواص مغناطیسی مواد",
+              "prof": "دکتر کریمیپور",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "id": "b2a959de-0471-4961-ad12-bbf32ae03bfa"
             }
           ],
           "فوتونیک ورودی ۱۴۰۴": [],
@@ -1230,7 +1214,7 @@
               "id": "b35f2745-f84c-464b-8d3b-f50a09728eaa"
             },
             {
-              "name": "موضوعات ویژه ۲",
+              "name": "موضوعات ویژه ۱",
               "prof": "دکتر توسلی",
               "unitCount": "3",
               "studentCount": "",
@@ -1246,7 +1230,10 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "d509a065-20ad-46ad-a06f-dd3813aa712e"
+              "id": "d509a065-20ad-46ad-a06f-dd3813aa712e",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
               "name": "روشهای پیشرفته در فیزیک محاسباتی و شبیه سازی",
@@ -1279,9 +1266,9 @@
               "unitCount": "3",
               "studentCount": "",
               "day1": "سه‌شنبه",
-              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "class1": "",
-              "day2": "سه‌شنبه",
+              "day2": "یک‌شنبه",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "class2": "",
               "hasExercise": false,
@@ -1290,18 +1277,21 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "46539bf1-3d77-4c39-ab6a-2e7504aef3a0"
+              "id": "46539bf1-3d77-4c39-ab6a-2e7504aef3a0",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
               "name": "ماده چگال پیشرفته ۲",
               "prof": "دکتر رستمی",
               "unitCount": "3",
               "studentCount": "",
-              "day1": "دوشنبه",
+              "day1": "یک‌شنبه",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "class1": "",
-              "day2": "دوشنبه",
-              "time2": "۱۳:۰۰ تا ۱۴:۳۰",
+              "day2": "سه‌شنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
               "class2": "",
               "hasExercise": false,
               "isLab": false,
@@ -1309,7 +1299,10 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "c98c1364-a288-4986-bcdf-b00819b8f500"
+              "id": "c98c1364-a288-4986-bcdf-b00819b8f500",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             }
           ],
           "اپتیک ورودی ۱۴۰۵": [
@@ -1356,7 +1349,7 @@
           "پلاسمای پزشکی ۱۴۰۵": [],
           "گرانش ورودی ۱۴۰۵": [
             {
-              "name": "امواج گرانشی",
+              "name": "موضوعات ویژه ۲",
               "prof": "دکتر اله‌یاری",
               "unitCount": "3",
               "studentCount": "",
@@ -1372,10 +1365,13 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "f5a55e63-9a9b-4269-b414-b81e06021863"
+              "id": "f5a55e63-9a9b-4269-b414-b81e06021863",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             },
             {
-              "name": "موضوعات ویژه ۱",
+              "name": "نظریه میدان‌های کوانتومی در فضا زمان خمیده",
               "prof": "دکتر واحدی",
               "unitCount": "3",
               "studentCount": "",
@@ -1391,7 +1387,10 @@
               "examDate": "",
               "examTime": "",
               "examLocation": "",
-              "id": "0a137b59-8ad2-4736-b0a7-c3318b841579"
+              "id": "0a137b59-8ad2-4736-b0a7-c3318b841579",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": ""
             }
           ]
         },
@@ -1595,7 +1594,6 @@
         "آزمایشگاه حالت جامد ۱",
         "آزمایشگاه اپتیک",
         "آزمایشگاه الکترونیک ۱",
-        "آزمایشگاه فیزیک عمومی ۱ برق",
         "کارگاه الکتروتکنیک"
       ],
       "serviceFacultiesDatabase": [
@@ -1603,8 +1601,7 @@
         "فنی و مهندسی",
         "علوم زیستی",
         "شیمی",
-        "ریاضی",
-        "هوافضا"
+        "ریاضی"
       ],
       "serviceCoursesDatabase": [
         {
@@ -3190,6 +3187,114 @@
           "resources": "",
           "syllabus": "دانشجو باید تحت نظر یک عضو هیئت علمی به عنوان استاد راهنما در مورد موضوعی که استاد راهنما تعیین می‌کند به صورت نظری یا تجربی به تحقیق بپردازد. در پایان کار نیز باید جلسه ارائه با حضور حداقل یک داور به جز استاد راهنما تشکیل شود. حاصل کار باید به عنوان گزارش پروژه‌ی کارشناسی تدوین و به کتابخانه ارائه شود. سطح پروژه باید در حد کارشناسی باشد.",
           "unitCount": "3"
+        },
+        {
+          "name": "کارگاه الکتروتکنیک گروه ۱",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "0c4533f6-ed2e-4def-a9a9-3779eaf9d3fa"
+        },
+        {
+          "name": "کارگاه الکتروتکنیک گروه ۲",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "bae30d10-e423-4ddd-acc2-ab2a11946217"
+        },
+        {
+          "name": "کارگاه الکتروتکنیک گروه ۳",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "c6cde53c-4da1-4ecd-b2c1-c1907ba7c6ec"
+        },
+        {
+          "name": "موضوعات ویژه ۲",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "a394beda-016f-4b94-a669-714ec2544e12"
+        },
+        {
+          "name": "موضوعات ویژه ۱",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "a2866902-0f24-4e90-ab53-13511176490f"
+        },
+        {
+          "name": "نظریه میدان‌های کوانتومی در فضا زمان خمیده",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "c119c384-cce6-4e90-bc85-bdeeb36144a8"
+        },
+        {
+          "name": "ترمودینامیک و مکانیک آماری ۲ گروه۱ - ۲۵ نفر",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "5771cfb4-4c08-4fb3-9f3c-e1cf32163aa6"
+        },
+        {
+          "name": "الکترومغناطیس ۱ گزوه ۲-۲۵ نفر",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "b2a0f6de-21d5-4303-b062-650f98f67dc1"
+        },
+        {
+          "name": "برنامه‌نویسی کامپیوتر-گروه ۱",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "239e5ba2-7015-4ab9-b53d-35137f57c380"
+        },
+        {
+          "name": "ماده چگال پیشرفته ۲",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "c47dceab-fc4a-4bc3-b0d8-0ea1ee68f895"
+        },
+        {
+          "name": "ترمودینامیک و مکانیک آماری ۲ گروه ۲-۲۵ نفر",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "eab47fc4-bbe9-4ea5-af24-67b94bfe030b"
+        },
+        {
+          "name": "الکترومغناطیس ۱ گروه ۱- ۲۵ نفر",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "50774a6a-9254-4470-9698-0910b284ff17"
+        },
+        {
+          "name": "ترابرد کوانتومی",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "c0eeeffb-e221-43de-91e8-faefe01d8ef5"
+        },
+        {
+          "name": "آزمایشگاه فیزیک پایه ۱-روزانه",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "6be09410-6d2c-4daf-85c9-082fcbbf8c53"
+        },
+        {
+          "name": "آزمایشگاه فیزیک پایه ۱-شبانه",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "9601f96b-71ff-4470-b7e7-b98b7c41ce0a"
+        },
+        {
+          "name": "آزمایشگاه فیزیک پایه ۳-گروه ۱",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "6a09383c-44dc-4118-ba58-e57aea0bab3a"
+        },
+        {
+          "name": "آزمایشگاه فیزیک پایه ۳-گروه ۲",
+          "courseType": "بدون نوع",
+          "unitCount": "1",
+          "id": "7856424e-4243-4d0e-8f33-7fe2cef1bb89"
+        },
+        {
+          "name": "آزمایشگاه حالت جامد پیشرفته",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "67bc5e2d-bb84-489e-8271-d78190e79948"
         }
       ],
       "profsDatabase": [
@@ -3265,7 +3370,7 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2026-12-27T17:42:29.461Z",
-  "version": "7.2.12",
+  "lastUpdated": "2026-12-29T07:10:58.929Z",
+  "version": "7.2.16",
   "schemaVersion": 1
 }
