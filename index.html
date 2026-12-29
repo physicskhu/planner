@@ -9,212 +9,95 @@
 :root {
     --green-900: #14532d;
     --green-700: #166534;
+    --green-600: #15803d;
     --green-100: #dcfce7;
     --green-50: #f0fdf4;
-    --border: #bbf7d0;
+    --border: #d7e6db;
     --text: #1f2937;
     --muted: #6b7280;
+    --indigo-700: #4338ca;
+    --indigo-600: #4f46e5;
+    --indigo-50: #eef2ff;
+    --indigo-border: #c7d2fe;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
     font-family: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
-    background: #f6faf7;
+    background-color: #f3f8f4;
+    background-image:
+        radial-gradient(circle at 88% -12%, rgba(52, 211, 153, .16), transparent 42%),
+        radial-gradient(circle at 6% 12%, rgba(79, 70, 229, .07), transparent 38%),
+        radial-gradient(circle at 50% 115%, rgba(13, 148, 136, .10), transparent 45%);
+    background-attachment: fixed;
     color: var(--text);
     min-height: 100vh;
 }
 /* ---------- هدر ---------- */
 .site-header {
-    background: linear-gradient(135deg, var(--green-900), var(--green-700));
+    position: relative;
+    background: linear-gradient(135deg, #0f3d22, var(--green-700) 55%, #15803d);
     color: #fff;
-    padding: clamp(14px, 3vw, 26px) clamp(12px, 4vw, 32px);
+    padding: clamp(14px, 2.6vw, 22px) clamp(12px, 4vw, 32px) clamp(18px, 3vw, 28px);
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
+    box-shadow: 0 6px 24px rgba(20, 83, 45, .22);
 }
-.site-header h1 { font-size: clamp(1.1rem, 3.5vw, 1.6rem); font-weight: 800; }
-.site-header .faculty { font-size: clamp(.8rem, 2.5vw, 1rem); opacity: .92; margin-top: 4px; }
+/* نوار رنگی ظریف زیر هدر — نسخه‌ی ۷.۲.۲۲ */
+.site-header::after {
+    content: '';
+    position: absolute;
+    right: 0; left: 0; bottom: 0; height: 4px;
+    background: linear-gradient(90deg, #22c55e, #0d9488, #4f46e5, #7c3aed);
+}
+.site-header h1 { font-size: clamp(1.02rem, 2.6vw, 1.32rem); font-weight: 800; }
+.site-header .faculty { font-size: clamp(.74rem, 2vw, .88rem); opacity: .92; margin-top: 4px; }
 .header-actions { display: flex; gap: 8px; align-items: center; }
 .btn-ghost {
     background: rgba(255,255,255,.14);
     color: #fff;
     border: 1px solid rgba(255,255,255,.35);
     border-radius: 9px;
-    padding: 8px 14px;
-    font-size: .85rem;
+    padding: 7px 13px;
+    font-size: .8rem;
     cursor: pointer;
     font-family: inherit;
+    transition: background .15s;
 }
-.btn-ghost:hover { background: rgba(255,255,255,.24); }
+.btn-ghost:hover { background: rgba(255,255,255,.26); }
 /* ---------- بدنه ---------- */
 main {
-    max-width: 1150px;
+    max-width: 1180px;
     margin: 0 auto;
-    padding: clamp(12px, 3vw, 26px) clamp(10px, 3vw, 24px) 40px;
+    padding: clamp(12px, 2.6vw, 22px) clamp(10px, 3vw, 24px) 40px;
 }
-.controls {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    align-items: flex-end;
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 14px 16px;
-    margin-bottom: 18px;
-}
-.field { display: flex; flex-direction: column; gap: 5px; min-width: 200px; flex: 1; }
-.field label { font-size: .8rem; color: var(--muted); font-weight: 700; }
-.field select, .field input {
-    font-family: inherit;
-    font-size: .95rem;
-    padding: 9px 12px;
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    background: var(--green-50);
-    color: var(--text);
-    outline: none;
-    width: 100%;
-}
-.field select:focus, .field input:focus { border-color: var(--green-700); }
-.summary-card {
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 12px 16px;
-    margin-bottom: 16px;
-    font-size: .88rem;
-    color: var(--muted);
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 22px;
-}
-.summary-card b { color: var(--green-900); }
-.table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: 14px; margin-bottom: 20px; }
-table.week { width: 100%; border-collapse: collapse; min-width: 640px; }
-table.week th, table.week td {
-    border: 1px solid var(--border);
-    padding: 10px 12px;
-    font-size: .9rem;
-    text-align: center;
-    vertical-align: top;
-}
-table.week thead th { background: var(--green-700); color: #fff; font-weight: 700; white-space: nowrap; }
-table.week tbody th { background: var(--green-100); color: var(--green-900); font-weight: 700; white-space: nowrap; }
-table.week td { background: #fff; min-width: 130px; }
-/* نسخه‌ی ۷.۰.۷ — خانه‌های بدون کلاس: خالی با پس‌زمینه‌ی خیلی ملایم */
-table.week td.empty { background: #f5faf7; }
-.course-line { margin-bottom: 6px; }
-.course-line:last-child { margin-bottom: 0; }
-.course-line .cname { font-weight: 700; color: var(--green-900); display: block; }
-.course-line .cmeta { font-size: .78rem; color: var(--muted); display: block; margin-top: 2px; }
-.section-title { font-size: 1rem; font-weight: 800; color: var(--green-900); margin: 4px 0 10px; }
-table.exam { width: 100%; border-collapse: collapse; min-width: 520px; }
-table.exam th, table.exam td { border: 1px solid var(--border); padding: 9px 12px; font-size: .88rem; text-align: center; }
-table.exam thead th { background: var(--green-700); color: #fff; }
-table.exam tbody tr:nth-child(even) { background: var(--green-50); }
-.empty-box {
-    background: #fffbeb;
-    border: 1px solid #fde68a;
-    color: #92400e;
-    border-radius: 14px;
-    padding: 18px;
-    font-size: .92rem;
-    text-align: center;
-}
-.error-box {
-    background: #fef2f2;
-    border: 1px solid #fecaca;
-    color: #991b1b;
-    border-radius: 14px;
-    padding: 18px;
-    font-size: .92rem;
-    text-align: center;
-    line-height: 2;
-}
-footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18px; }
-/* ---------- مودال رمز ---------- */
-.gate-overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(20, 83, 45, .55);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 16px;
-    z-index: 100;
-}
-.gate-card {
-    background: #fff;
-    border-radius: 18px;
-    padding: clamp(20px, 5vw, 34px);
-    width: 100%;
-    max-width: 420px;
-    text-align: center;
-    box-shadow: 0 18px 50px rgba(0,0,0,.25);
-}
-.gate-card .icon { font-size: 2.2rem; }
-.gate-card h2 { color: var(--green-900); font-size: 1.15rem; margin: 10px 0 6px; }
-.gate-card p { color: var(--muted); font-size: .88rem; margin-bottom: 16px; }
-.gate-card input {
-    width: 100%;
-    font-family: inherit;
-    font-size: 1rem;
-    padding: 11px 14px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    text-align: center;
-    background: var(--green-50);
-    outline: none;
-}
-.gate-card input:focus { border-color: var(--green-700); }
-.gate-card button {
-    width: 100%;
-    margin-top: 12px;
-    background: var(--green-700);
-    color: #fff;
-    border: none;
-    border-radius: 10px;
-    padding: 12px;
-    font-size: 1rem;
-    font-weight: 700;
-    cursor: pointer;
-    font-family: inherit;
-}
-.gate-card button:hover { background: var(--green-900); }
-.gate-error { color: #b91c1c; font-size: .82rem; margin-top: 10px; min-height: 1.2em; }
-.hidden { display: none !important; }
-/* ---------- نسخه‌ی ۷.۲.۱۷ — انتخاب نوع برنامه (استادان / دانشجویان) ----------
-   هر دکمه هویت رنگی خودش را دارد: استادان سبز، دانشجویان آبی.
-   دکمه‌ی غیرفعال هم «سفیدِ بی‌رمق» نیست؛ پس‌زمینه‌ی رنگی روشن + قاب پررنگ +
-   متن ضخیم رنگی دارد تا در نگاه نخست هر دو برنامه دیده شوند. */
+/* ---------- نسخه‌ی ۷.۲.۲۲ — انتخاب نوع برنامه (استادان / دانشجویان) ----------
+   بدون آیکون (درخواست کاربر)؛ فقط متنِ ضخیم + زیرنویسِ روشن و همان هویت
+   رنگی قبلی: استادان سبز، دانشجویان آبی. */
 .view-tabs {
     display: flex;
     gap: 10px;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     flex-wrap: wrap;
 }
 .view-tab {
     flex: 1;
     min-width: 180px;
-    padding: 13px 16px;
+    padding: 11px 16px;
     border-radius: 12px;
     border: 2px solid transparent;
     font-family: inherit;
-    font-size: 1rem;
+    font-size: .9rem;
     font-weight: 800;
     cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
+    text-align: center;
     transition: background .15s, color .15s, box-shadow .15s, transform .15s;
 }
-.view-tab .tab-icon { font-size: 1.25rem; line-height: 1; }
 .view-tab .tab-hint {
     display: block;
-    font-size: .72rem;
+    font-size: .7rem;
     font-weight: 600;
     opacity: .8;
     margin-top: 2px;
@@ -247,13 +130,286 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18
 }
 #tabProfs:not(.active):hover { background: #d1fae5; border-color: var(--green-700); }
 #tabStudents:not(.active):hover { background: #dbeafe; border-color: #1d4ed8; }
+/* ---------- کنترل‌ها ---------- */
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 18px rgba(22, 101, 52, .06);
+}
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 190px; flex: 1; }
+.field label { font-size: .73rem; color: var(--muted); font-weight: 700; }
+.field select, .field input {
+    font-family: inherit;
+    font-size: .86rem;
+    padding: 8px 11px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--green-50);
+    color: var(--text);
+    outline: none;
+    width: 100%;
+}
+.field select:focus, .field input:focus {
+    border-color: var(--green-700);
+    box-shadow: 0 0 0 3px rgba(22, 101, 52, .10);
+}
+/* ---------- نوار خلاصه — چیپ‌های کوچک ---------- */
+.summary-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+    margin-bottom: 12px;
+    font-size: .78rem;
+    color: var(--muted);
+    align-items: center;
+}
+.summary-card > span {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 10px rgba(22, 101, 52, .05);
+}
+.summary-card b { color: var(--green-900); }
+/* ---------- نسخه‌ی ۷.۲.۲۲ — دو ستون کنارِ هم: برنامه‌ی هفتگی + امتحانات ---------- */
+.dual-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    gap: 14px;
+    align-items: start;
+}
+.dual-grid.single { grid-template-columns: 1fr; }
+@media (max-width: 940px) {
+    .dual-grid { grid-template-columns: 1fr; }
+}
+.panel {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 12px 14px 14px;
+    box-shadow: 0 10px 30px rgba(22, 101, 52, .08);
+}
+.panel-week { border-top: 4px solid var(--green-700); }
+.panel-exam { border-top: 4px solid var(--indigo-600); }
+.panel-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.panel-head h2 { font-size: .92rem; font-weight: 800; color: var(--green-900); }
+.panel-exam .panel-head h2 { color: #312e81; }
+.panel-badge {
+    font-size: .7rem;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 3px 11px;
+    background: var(--green-100);
+    color: var(--green-900);
+    border: 1px solid #bbe7c8;
+    white-space: nowrap;
+}
+.panel-exam .panel-badge {
+    background: var(--indigo-50);
+    color: #3730a3;
+    border-color: var(--indigo-border);
+}
+/* ---------- جدول هفتگی ---------- */
+.table-wrap { overflow-x: auto; animation: fadeUp .3s ease both; }
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: none; }
+}
+table.week { width: 100%; border-collapse: collapse; min-width: 560px; }
+table.week th, table.week td {
+    border: 1px solid var(--border);
+    padding: 7px 8px;
+    font-size: .78rem;
+    text-align: center;
+    vertical-align: top;
+}
+table.week thead th {
+    background: linear-gradient(180deg, var(--green-600), var(--green-700));
+    color: #fff;
+    font-weight: 700;
+    white-space: nowrap;
+    font-size: .74rem;
+}
+table.week tbody th {
+    background: linear-gradient(180deg, var(--green-100), #d1fae5);
+    color: var(--green-900);
+    font-weight: 700;
+    white-space: nowrap;
+    font-size: .74rem;
+}
+table.week td { background: #fff; min-width: 104px; }
+table.week tbody tr:nth-child(even) td { background: #f9fdfa; }
+table.week tbody tr:hover td { background: var(--green-50); }
+/* خانه‌های بدون کلاس: خالی با پس‌زمینه‌ی خیلی ملایم */
+table.week td.empty { background: #f6faf7 !important; }
+/* چیپ‌های درس — نسخه‌ی ۷.۲.۲۲ */
+.course-line {
+    background: #f4fdf7;
+    border: 1px solid #d3f1df;
+    border-radius: 9px;
+    padding: 5px 7px;
+    margin-bottom: 6px;
+}
+.course-line:last-child { margin-bottom: 0; }
+.course-line .cname {
+    font-weight: 700;
+    color: var(--green-900);
+    display: block;
+    font-size: .77rem;
+    line-height: 1.5;
+}
+.course-line .cmeta {
+    font-size: .67rem;
+    color: var(--muted);
+    display: block;
+    margin-top: 2px;
+    line-height: 1.6;
+}
+/* ---------- جدول امتحانات — هویت بنفشِ جدا از برنامه‌ی هفتگی ---------- */
+table.exam { width: 100%; border-collapse: collapse; min-width: 400px; }
+table.exam th, table.exam td {
+    border: 1px solid var(--indigo-border);
+    padding: 6px 8px;
+    font-size: .75rem;
+    text-align: center;
+}
+table.exam thead th {
+    background: linear-gradient(180deg, var(--indigo-600), var(--indigo-700));
+    color: #fff;
+    font-weight: 700;
+    font-size: .73rem;
+}
+table.exam tbody tr:nth-child(even) { background: #f7f9ff; }
+table.exam tbody tr:hover { background: var(--indigo-50); }
+/* ---------- حالت خالی ---------- */
+.empty-box {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    color: #92400e;
+    border-radius: 14px;
+    padding: 16px;
+    font-size: .82rem;
+    text-align: center;
+}
+.exam-empty {
+    background: var(--indigo-50);
+    border: 1px dashed var(--indigo-border);
+    color: #3730a3;
+}
+.error-box {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    border-radius: 14px;
+    padding: 18px;
+    font-size: .86rem;
+    text-align: center;
+    line-height: 2;
+}
+footer { text-align: center; color: var(--muted); font-size: .72rem; padding: 16px 10px 26px; }
+footer::before {
+    content: '';
+    display: block;
+    width: min(420px, 70%);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #cbdcd0, transparent);
+    margin: 0 auto 12px;
+}
+/* ---------- مودال رمز ---------- */
+.gate-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 46, 27, .58);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 100;
+}
+.gate-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: clamp(20px, 5vw, 34px);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 24px 70px rgba(0,0,0,.32);
+    border-top: 5px solid var(--green-700);
+}
+.gate-card .icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green-100), var(--indigo-50));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+.gate-card h2 { color: var(--green-900); font-size: 1.05rem; margin: 12px 0 6px; }
+.gate-card p { color: var(--muted); font-size: .8rem; margin-bottom: 16px; }
+.gate-card input {
+    width: 100%;
+    font-family: inherit;
+    font-size: .95rem;
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-align: center;
+    background: var(--green-50);
+    outline: none;
+}
+.gate-card input:focus {
+    border-color: var(--green-700);
+    box-shadow: 0 0 0 3px rgba(22, 101, 52, .10);
+}
+.gate-card button {
+    width: 100%;
+    margin-top: 12px;
+    background: linear-gradient(180deg, var(--green-600), var(--green-700));
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: .95rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    transition: filter .15s;
+}
+.gate-card button:hover { filter: brightness(1.08); }
+.gate-error { color: #b91c1c; font-size: .8rem; margin-top: 10px; min-height: 1.2em; }
+.hidden { display: none !important; }
 /* ---------- چاپ ---------- */
 @media print {
-    @page { size: A4 landscape; margin: 10mm; }
-    .site-header, .controls, .header-actions, footer { display: none !important; }
-    body { background: #fff; }
-    .table-wrap { border: none; }
-    table.week th, table.week td { border: 1px solid #999; }
+    @page { size: A4 landscape; margin: 8mm; }
+    .site-header, .controls, .header-actions, .view-tabs, footer { display: none !important; }
+    body { background: #fff !important; background-image: none !important; }
+    main { max-width: none; padding: 0; }
+    .panel { box-shadow: none; border: 1px solid #999; }
+    .panel-week { border-top: 3px solid var(--green-700); }
+    .panel-exam { border-top: 3px solid var(--indigo-600); }
+    .dual-grid { gap: 8mm; }
+    .table-wrap { animation: none; }
+    table.week th, table.week td, table.exam th, table.exam td { border: 1px solid #999; }
 }
 </style>
 </head>
@@ -272,20 +428,16 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18
 
 <main>
     <div id="appBody" class="hidden">
-        <!-- نسخه‌ی ۷.۰.۸ + ۷.۲.۱۷ — بعد از ورود، کاربر نوع برنامه را انتخاب می‌کند؛
-             هر دو دکمه همیشه به‌روشنی دیده می‌شوند (سبز = استادان، آبی = دانشجویان) -->
+        <!-- نسخه‌ی ۷.۰.۸ + ۷.۲.۲۲ — بعد از ورود، کاربر نوع برنامه را انتخاب می‌کند؛
+             دکمه‌ها بدون آیکون‌اند (درخواست کاربر) و متن + زیرنویسِ روشن دارند -->
         <div class="view-tabs">
             <button type="button" class="view-tab active" id="tabProfs">
-                <span class="tab-icon">🧑‍🏫</span>
-                <span>برنامه‌ی استادان
-                    <span class="tab-hint">جدول هفتگی هر استاد</span>
-                </span>
+                برنامه‌ی استادان
+                <span class="tab-hint">جدول هفتگی و امتحانات هر استاد</span>
             </button>
             <button type="button" class="view-tab" id="tabStudents">
-                <span class="tab-icon">🎓</span>
-                <span>برنامه‌ی دانشجویان
-                    <span class="tab-hint">جدول هفتگی هر گروه درسی</span>
-                </span>
+                برنامه‌ی دانشجویان
+                <span class="tab-hint">جدول هفتگی و امتحانات هر گروه درسی</span>
             </button>
         </div>
         <div class="controls">
@@ -312,8 +464,11 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18
         </div>
 
         <div class="summary-card" id="summaryCard"></div>
-        <div id="scheduleArea"></div>
-        <div id="examArea"></div>
+        <!-- نسخه‌ی ۷.۲.۲۲ — برنامه‌ی هفتگی و جدول امتحانات، دو ستون کنارِ هم -->
+        <div class="dual-grid" id="dualGrid">
+            <div id="scheduleArea" class="panel panel-week"></div>
+            <div id="examArea" class="panel panel-exam"></div>
+        </div>
     </div>
     <div id="errorArea" class="hidden"></div>
 </main>
@@ -578,17 +733,23 @@ function buildWeekTableHtml(sessions) {
 }
 
 // جدول امتحانات مشترک — ستون دوم بسته به نوع نمای فعلی فرق می‌کند
-function buildExamsHtml(sessions) {
+// جدول امتحانات مشترک — نسخه‌ی ۷.۲.۲۲:
+//  • دروسِ «حذف‌شده از جدول امتحانات» (noExam) در صفحه‌ی عمومی هم نمایش داده نمی‌شوند.
+//  • عنوانِ بخش به سرصفحه‌ی پنل منتقل شد (چیدمان دو ستونی کنارِ برنامه‌ی هفتگی).
+function collectExamRows(sessions) {
     const exams = [];
     sessions.forEach(function (s) {
-        if (s.course.examDate && !exams.some(function (e) { return e.course.id === s.course.id; })) {
+        if (s.course.examDate && !s.course.noExam &&
+            !exams.some(function (e) { return e.course.id === s.course.id; })) {
             exams.push(s);
         }
     });
     exams.sort(function (a, b) { return String(a.course.examDate).localeCompare(String(b.course.examDate), 'fa'); });
-    if (!exams.length) return '';
-    let ex = '<h3 class="section-title">📝 برنامه‌ی امتحانات</h3>' +
-             '<div class="table-wrap"><table class="exam"><thead><tr>' +
+    return exams;
+}
+
+function buildExamsHtml(exams) {
+    let ex = '<div class="table-wrap"><table class="exam"><thead><tr>' +
              '<th>درس</th>' + (currentView === 'students' ? '<th>استاد</th>' : '<th>مقطع — گروه</th>') +
              '<th>تاریخ امتحان</th><th>ساعت</th><th>محل</th>' +
              '</tr></thead><tbody>';
@@ -616,60 +777,90 @@ function countUnits(sessions) {
     return { count: Object.keys(courseIds).length, units: units };
 }
 
+function faNum(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[+d]; });
+}
+
 function renderAll() {
     const termName = document.getElementById('termSelect').value;
     const term = DATA.allTerms[termName];
     const summary = document.getElementById('summaryCard');
     const area = document.getElementById('scheduleArea');
     const examArea = document.getElementById('examArea');
+    const dual = document.getElementById('dualGrid');
 
     const updatedRaw = DATA.lastUpdated ? String(DATA.lastUpdated) : '';
     const updatedFa = updatedRaw ? formatFaDate(updatedRaw) : '—';
     const updatedSpan = '<span title="' + escapeHtml(updatedRaw) + '">آخرین بروزرسانی: <b>' + escapeHtml(updatedFa) + '</b></span>';
 
+    // نسخه‌ی ۷.۲.۲۲ — برنامه‌ی هفتگی و جدول امتحانات در دو ستون کنار هم
+    // (در یک نگاه دیده می‌شوند)؛ در صفحه‌ی باریک، زیر هم می‌افتند.
+    function setPanels(weekHtml, examHtml) {
+        area.innerHTML = weekHtml;
+        examArea.innerHTML = examHtml;
+        if (dual) {
+            dual.classList.toggle('single', !examHtml);
+            dual.style.display = (!weekHtml && !examHtml) ? 'none' : '';
+        }
+    }
+    function weekHead(badge) {
+        return '<div class="panel-head"><h2>📅 برنامه‌ی هفتگی</h2>' + (badge || '') + '</div>';
+    }
+    function examHead(badge) {
+        return '<div class="panel-head"><h2>📝 برنامه‌ی امتحانات</h2>' + (badge || '') + '</div>';
+    }
+
     // ===== نمای دانشجویان: یک مقطع + یک گروه آموزشی =====
     if (currentView === 'students') {
         const level = document.getElementById('levelSelect').value;
         const group = document.getElementById('groupSelect').value;
-        if (!term || !level || !group) { area.innerHTML = ''; examArea.innerHTML = ''; summary.innerHTML = ''; return; }
+        if (!term || !level || !group) { setPanels('', ''); summary.innerHTML = ''; return; }
 
         const sessions = collectGroupSessions(term, level, group);
         const cnt = countUnits(sessions);
         summary.innerHTML =
             '<span>🎓 <b>' + escapeHtml(level) + ' — گروه ' + escapeHtml(group) + '</b></span>' +
-            '<span>تعداد درس: <b>' + cnt.count + '</b></span>' +
-            '<span>جمع واحد: <b>' + cnt.units + '</b></span>' +
+            '<span>تعداد درس: <b>' + faNum(cnt.count) + '</b></span>' +
+            '<span>جمع واحد: <b>' + faNum(cnt.units) + '</b></span>' +
             updatedSpan;
 
         if (!sessions.length) {
-            area.innerHTML = '<div class="empty-box">برنامه‌ای برای این گروه در این نیم‌سال ثبت نشده است.</div>';
-            examArea.innerHTML = '';
+            setPanels('<div class="empty-box">برنامه‌ای برای این گروه در این نیم‌سال ثبت نشده است.</div>', '');
             return;
         }
-        area.innerHTML = buildWeekTableHtml(sessions);
-        examArea.innerHTML = buildExamsHtml(sessions);
+        const examRows = collectExamRows(sessions);
+        setPanels(
+            weekHead('<span class="panel-badge">' + faNum(cnt.count) + ' درس</span>') + buildWeekTableHtml(sessions),
+            examRows.length
+                ? examHead('<span class="panel-badge">' + faNum(examRows.length) + ' امتحان</span>') + buildExamsHtml(examRows)
+                : examHead() + '<div class="empty-box exam-empty">هنوز برنامه‌ی امتحانی برای این گروه ثبت نشده است.</div>'
+        );
         return;
     }
 
     // ===== نمای استادان =====
     const profName = document.getElementById('profSelect').value;
-    if (!term || !profName) { area.innerHTML = ''; examArea.innerHTML = ''; summary.innerHTML = ''; return; }
+    if (!term || !profName) { setPanels('', ''); summary.innerHTML = ''; return; }
 
     const sessions = collectSessions(term, profName);
     const cnt = countUnits(sessions);
     summary.innerHTML =
         '<span>استاد: <b>' + escapeHtml(profName) + '</b></span>' +
-        '<span>تعداد درس: <b>' + cnt.count + '</b></span>' +
-        '<span>جمع واحد: <b>' + cnt.units + '</b></span>' +
+        '<span>تعداد درس: <b>' + faNum(cnt.count) + '</b></span>' +
+        '<span>جمع واحد: <b>' + faNum(cnt.units) + '</b></span>' +
         updatedSpan;
 
     if (!sessions.length) {
-        area.innerHTML = '<div class="empty-box">برنامه‌ای برای این استاد در این نیم‌سال ثبت نشده است.</div>';
-        examArea.innerHTML = '';
+        setPanels('<div class="empty-box">برنامه‌ای برای این استاد در این نیم‌سال ثبت نشده است.</div>', '');
         return;
     }
-    area.innerHTML = buildWeekTableHtml(sessions);
-    examArea.innerHTML = buildExamsHtml(sessions);
+    const examRows = collectExamRows(sessions);
+    setPanels(
+        weekHead('<span class="panel-badge">' + faNum(cnt.count) + ' درس</span>') + buildWeekTableHtml(sessions),
+        examRows.length
+            ? examHead('<span class="panel-badge">' + faNum(examRows.length) + ' امتحان</span>') + buildExamsHtml(examRows)
+            : examHead() + '<div class="empty-box exam-empty">هنوز برنامه‌ی امتحانی برای این استاد ثبت نشده است.</div>'
+    );
 }
 
 function escapeHtml(s) {
