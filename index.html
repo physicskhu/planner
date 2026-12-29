@@ -185,33 +185,68 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18
 .gate-card button:hover { background: var(--green-900); }
 .gate-error { color: #b91c1c; font-size: .82rem; margin-top: 10px; min-height: 1.2em; }
 .hidden { display: none !important; }
-/* ---------- نسخه‌ی ۷.۰.۸ — انتخاب نوع برنامه (استادان / دانشجویان) ---------- */
+/* ---------- نسخه‌ی ۷.۲.۱۷ — انتخاب نوع برنامه (استادان / دانشجویان) ----------
+   هر دکمه هویت رنگی خودش را دارد: استادان سبز، دانشجویان آبی.
+   دکمه‌ی غیرفعال هم «سفیدِ بی‌رمق» نیست؛ پس‌زمینه‌ی رنگی روشن + قاب پررنگ +
+   متن ضخیم رنگی دارد تا در نگاه نخست هر دو برنامه دیده شوند. */
 .view-tabs {
     display: flex;
-    gap: 8px;
+    gap: 10px;
     margin-bottom: 14px;
     flex-wrap: wrap;
 }
 .view-tab {
     flex: 1;
-    min-width: 170px;
-    padding: 12px 16px;
+    min-width: 180px;
+    padding: 13px 16px;
     border-radius: 12px;
-    border: 1px solid var(--border);
-    background: #fff;
-    color: var(--muted);
+    border: 2px solid transparent;
     font-family: inherit;
-    font-size: .95rem;
-    font-weight: 700;
+    font-size: 1rem;
+    font-weight: 800;
     cursor: pointer;
-    transition: background .15s, color .15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    transition: background .15s, color .15s, box-shadow .15s, transform .15s;
 }
-.view-tab.active {
+.view-tab .tab-icon { font-size: 1.25rem; line-height: 1; }
+.view-tab .tab-hint {
+    display: block;
+    font-size: .72rem;
+    font-weight: 600;
+    opacity: .8;
+    margin-top: 2px;
+}
+/* دکمه‌ی استادان — هویت سبز */
+#tabProfs {
+    background: #ecfdf5;
+    border-color: #34d399;
+    color: #065f46;
+}
+#tabProfs.active {
     background: var(--green-700);
-    color: #fff;
     border-color: var(--green-700);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(22, 101, 52, .35);
+    transform: translateY(-1px);
 }
-.view-tab:not(.active):hover { border-color: var(--green-700); color: var(--green-900); }
+/* دکمه‌ی دانشجویان — هویت آبی */
+#tabStudents {
+    background: #eff6ff;
+    border-color: #60a5fa;
+    color: #1e40af;
+}
+#tabStudents.active {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(29, 78, 216, .35);
+    transform: translateY(-1px);
+}
+#tabProfs:not(.active):hover { background: #d1fae5; border-color: var(--green-700); }
+#tabStudents:not(.active):hover { background: #dbeafe; border-color: #1d4ed8; }
 /* ---------- چاپ ---------- */
 @media print {
     @page { size: A4 landscape; margin: 10mm; }
@@ -237,10 +272,21 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 18
 
 <main>
     <div id="appBody" class="hidden">
-        <!-- نسخه‌ی ۷.۰.۸ — بعد از ورود، کاربر نوع برنامه را انتخاب می‌کند -->
+        <!-- نسخه‌ی ۷.۰.۸ + ۷.۲.۱۷ — بعد از ورود، کاربر نوع برنامه را انتخاب می‌کند؛
+             هر دو دکمه همیشه به‌روشنی دیده می‌شوند (سبز = استادان، آبی = دانشجویان) -->
         <div class="view-tabs">
-            <button type="button" class="view-tab active" id="tabProfs">برنامه‌ی استادان</button>
-            <button type="button" class="view-tab" id="tabStudents">برنامه‌ی دانشجویان</button>
+            <button type="button" class="view-tab active" id="tabProfs">
+                <span class="tab-icon">🧑‍🏫</span>
+                <span>برنامه‌ی استادان
+                    <span class="tab-hint">جدول هفتگی هر استاد</span>
+                </span>
+            </button>
+            <button type="button" class="view-tab" id="tabStudents">
+                <span class="tab-icon">🎓</span>
+                <span>برنامه‌ی دانشجویان
+                    <span class="tab-hint">جدول هفتگی هر گروه درسی</span>
+                </span>
+            </button>
         </div>
         <div class="controls">
             <div class="field">
