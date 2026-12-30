@@ -669,7 +669,7 @@
               "isLab": false,
               "isFirstTime": false,
               "examDate": "1406/04/12",
-              "examTime": "۸:۰۰ تا ۹:۳۰",
+              "examTime": "۱۰:۰۰ تا ۱۱:۳۰",
               "examLocation": "",
               "id": "c8d4b30f-edb0-471a-8b12-209cf46099c1"
             },
@@ -726,7 +726,7 @@
               "isLab": false,
               "isFirstTime": false,
               "examDate": "1406/04/01",
-              "examTime": "۸:۰۰ تا ۹:۳۰",
+              "examTime": "۱۰:۰۰ تا ۱۱:۳۰",
               "examLocation": "",
               "id": "8af33988-db0d-478b-8e2a-16a359796ae2",
               "isService": false,
@@ -3342,7 +3342,7 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2026-12-30T05:33:33.624Z",
+  "lastUpdated": "2026-12-30T05:49:06.743Z",
   "version": "7.2.26",
   "schemaVersion": 1
 }
