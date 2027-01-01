@@ -1357,10 +1357,10 @@
               "prof": "دکتر اله‌یاری",
               "unitCount": "3",
               "studentCount": "",
-              "day1": "یک‌شنبه",
+              "day1": "سه‌شنبه",
               "time1": "۱۰:۰۰ تا ۱۱:۳۰",
               "class1": "",
-              "day2": "یک‌شنبه",
+              "day2": "سه‌شنبه",
               "time2": "۱۳:۰۰ تا ۱۴:۳۰",
               "class2": "",
               "hasExercise": false,
@@ -1514,9 +1514,9 @@
             {
               "id": "6d0a542f-8de8-4fee-b72a-7c44dea8ad05",
               "name": "فیزیک عمومی ۲",
-              "prof": "دکتر کریمیپور",
+              "prof": "دکتر اله‌یاری",
               "unitCount": "3",
-              "studentCount": 0,
+              "studentCount": "",
               "hasExercise": false,
               "isLab": false,
               "isFirstTime": false,
@@ -1560,7 +1560,7 @@
           "سرویس - شیمی (شیمی)": [
             {
               "name": "فیزیک عمومی ۱ شیمی گروه ۱",
-              "prof": "",
+              "prof": "دکتر کریمیپور",
               "unitCount": "3",
               "studentCount": "",
               "day1": "یک‌شنبه",
@@ -1648,7 +1648,7 @@
           "سرویس - علوم زیستی (جانوری)": [
             {
               "name": "فیزیک عمومی ۱- جانوری",
-              "prof": "",
+              "prof": "دکتر کریمیپور",
               "unitCount": "2",
               "studentCount": "",
               "day1": "یک‌شنبه",
@@ -1694,7 +1694,7 @@
             },
             {
               "name": "فیزیک عمومی ۲-بیوتک",
-              "prof": "",
+              "prof": "دکتر کریمیپور",
               "unitCount": "2",
               "studentCount": "",
               "day1": "یک‌شنبه",
@@ -3659,6 +3659,12 @@
           "courseType": "بدون نوع",
           "unitCount": "2",
           "id": "9a1d3122-37cb-4904-94d9-d4ec37208db9"
+        },
+        {
+          "name": "فیزیک عمومی ۲",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "be47a18c-2fdd-4776-aefa-4bd278212562"
         }
       ],
       "profsDatabase": [
@@ -3734,7 +3740,7 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2027-01-01T08:18:55.825Z",
+  "lastUpdated": "2027-01-01T11:19:14.209Z",
   "version": "7.2.26",
   "schemaVersion": 1
 }
