@@ -956,10 +956,10 @@
               "unitCount": "2",
               "studentCount": "",
               "day1": "دوشنبه",
-              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "class1": "آزمایشگاه حالت جامد ۱",
-              "day2": "دوشنبه",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "day2": "",
+              "time2": "",
               "class2": "آزمایشگاه حالت جامد ۱",
               "hasExercise": false,
               "isLab": true,
@@ -1441,6 +1441,27 @@
               "examTime": "",
               "examLocation": "",
               "id": "49c881f9-d617-474d-9bbb-800b8c0fd016"
+            },
+            {
+              "id": "33da583e-d021-4f87-8a9a-7d0387752082",
+              "name": "آزمایشگاه فیزیک پایه ۲",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "سه‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۲",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
             }
           ],
           "سرویس - فنی و مهندسی (مکانیک)": [
@@ -1532,6 +1553,48 @@
               "examDate": "",
               "examTime": "",
               "examLocation": ""
+            },
+            {
+              "id": "44ead20d-6f8a-4c09-98cf-b7ebd4420533",
+              "name": "آزمایشگاه فیزیک پایه ۲",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "دوشنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۲",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            },
+            {
+              "id": "5014135f-bcb2-4f38-aa5b-f3a04114b935",
+              "name": "آزمایشگاه فیزیک پایه ۲",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "دوشنبه",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۲",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
             }
           ],
           "سرویس - شیمی": [
@@ -1582,7 +1645,7 @@
             },
             {
               "name": "فیزیک عموم۱ - شیمی - گروه۲",
-              "prof": "",
+              "prof": "دکتر مهاجر",
               "unitCount": "3",
               "studentCount": "",
               "day1": "یک‌شنبه",
@@ -1605,14 +1668,14 @@
             {
               "id": "031c87e0-c6f4-47e7-ab60-fcf887d8c6e3",
               "name": "آزمایشگاه فیزیک پایه ۱",
-              "prof": "",
+              "prof": "آقای جمشیدی",
               "unitCount": "1",
-              "studentCount": 16,
+              "studentCount": "16",
               "hasExercise": false,
               "isLab": true,
               "isFirstTime": false,
-              "isService": false,
-              "serviceFaculty": "",
+              "isService": true,
+              "serviceFaculty": "شیمی",
               "day1": "سه‌شنبه",
               "time1": "۱۳:۰۰ تا ۱۴:۳۰",
               "class1": "آزمایشگاه فیزیک پایه ۱",
@@ -1621,19 +1684,20 @@
               "class2": "",
               "examDate": "",
               "examTime": "",
-              "examLocation": ""
+              "examLocation": "",
+              "targetGroup": "شیمی"
             },
             {
               "id": "e2796c2f-099e-461b-9299-35529854968a",
               "name": "آزمایشگاه فیزیک پایه ۱",
-              "prof": "",
+              "prof": "آقای سیادتی",
               "unitCount": "1",
-              "studentCount": 16,
+              "studentCount": "16",
               "hasExercise": false,
               "isLab": true,
               "isFirstTime": false,
-              "isService": false,
-              "serviceFaculty": "",
+              "isService": true,
+              "serviceFaculty": "شیمی",
               "day1": "سه‌شنبه",
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "class1": "آزمایشگاه فیزیک پایه ۱",
@@ -1642,7 +1706,8 @@
               "class2": "",
               "examDate": "",
               "examTime": "",
-              "examLocation": ""
+              "examLocation": "",
+              "targetGroup": "شیمی"
             }
           ],
           "سرویس - علوم زیستی (جانوری)": [
@@ -1693,7 +1758,7 @@
               "id": "7839f6d2-8741-4142-bc5e-2db765ec80cd"
             },
             {
-              "name": "فیزیک عمومی ۲-بیوتک",
+              "name": "مبانی فیزیک ۲-بیوتک",
               "prof": "دکتر کریمیپور",
               "unitCount": "2",
               "studentCount": "",
@@ -1718,7 +1783,7 @@
           "سرویس - علوم زیستی (سلولی)": [
             {
               "name": "آزمایشگاه فیزیک پایه ۱",
-              "prof": "",
+              "prof": "خانم قصابی",
               "unitCount": "1",
               "studentCount": "16",
               "day1": "دوشنبه",
@@ -1907,6 +1972,11 @@
           "name": "فیزیک عمومی ۱- جانوری",
           "defaultUnitCount": "2",
           "id": "21174992-43d1-4c22-bb7f-918bc7c04539"
+        },
+        {
+          "name": "مبانی فیزیک ۲-بیوتک",
+          "defaultUnitCount": "2",
+          "id": "c98fd13f-13bd-46cc-b59e-54a5299176de"
         }
       ],
       "targetGroupsDatabase": [
@@ -3665,6 +3735,12 @@
           "courseType": "بدون نوع",
           "unitCount": "3",
           "id": "be47a18c-2fdd-4776-aefa-4bd278212562"
+        },
+        {
+          "name": "مبانی فیزیک ۲-بیوتک",
+          "courseType": "بدون نوع",
+          "unitCount": "2",
+          "id": "6c0a69fb-a744-4b2f-a2c1-e46f13ea0726"
         }
       ],
       "profsDatabase": [
@@ -3691,7 +3767,10 @@
         "دکتر واحدی",
         "دکتر اله‌یاری",
         "دکتر مجلس‌آرا",
-        "دکتر حجازی"
+        "دکتر حجازی",
+        "آقای جمشیدی",
+        "آقای سیادتی",
+        "خانم قصابی"
       ],
       "examStartDate": "1406/04/01",
       "examEndDate": "1406/04/14",
@@ -3724,7 +3803,10 @@
     "دکتر واحدی",
     "دکتر اله‌یاری",
     "دکتر مجلس‌آرا",
-    "دکتر حجازی"
+    "دکتر حجازی",
+    "آقای جمشیدی",
+    "آقای سیادتی",
+    "خانم قصابی"
   ],
   "times": [
     "۸:۰۰ تا ۹:۳۰",
@@ -3740,7 +3822,7 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2027-01-01T11:19:14.209Z",
+  "lastUpdated": "2027-01-01T21:29:02.736Z",
   "version": "7.2.26",
   "schemaVersion": 1
 }
