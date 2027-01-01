@@ -886,6 +886,28 @@
               "examTime": "۸:۰۰ تا ۹:۳۰",
               "examLocation": "",
               "id": "ed6c6e8d-d329-4e45-bb70-b73ff63de7d1"
+            },
+            {
+              "name": "آزمایشگاه اپتیک و لیزر ارشد",
+              "prof": "دکتر حیدری",
+              "unitCount": "2",
+              "studentCount": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "آزمایشگاه اپتیک",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": false,
+              "serviceFaculty": "",
+              "targetGroup": "",
+              "id": "05ee1025-8dbd-445e-80c5-92827f325319"
             }
           ],
           "جامد ورودی ۱۴۰۴": [],
@@ -1041,7 +1063,7 @@
               "time1": "۱۵:۰۰ تا ۱۶:۳۰",
               "class1": "",
               "day2": "سه‌شنبه",
-              "time2": "۱۵:۰۰ تا ۱۶:۳۰",
+              "time2": "۸:۰۰ تا ۹:۳۰",
               "class2": "",
               "hasExercise": false,
               "isLab": false,
@@ -1511,6 +1533,256 @@
               "examTime": "",
               "examLocation": ""
             }
+          ],
+          "سرویس - شیمی": [
+            {
+              "id": "da20290a-4676-4eb5-93b2-32dd0d063dda",
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "دوشنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
+          ],
+          "سرویس - شیمی (شیمی)": [
+            {
+              "name": "فیزیک عمومی ۱ شیمی گروه ۱",
+              "prof": "",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "",
+              "day2": "سه‌شنبه",
+              "time2": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "شیمی",
+              "targetGroup": "شیمی",
+              "id": "80d1c639-806e-4426-93c5-8a52880d0b65"
+            },
+            {
+              "name": "فیزیک عموم۱ - شیمی - گروه۲",
+              "prof": "",
+              "unitCount": "3",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "دوشنبه",
+              "time2": "۸:۰۰ تا ۹:۳۰",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "شیمی",
+              "targetGroup": "شیمی",
+              "id": "db9c4a0b-562c-44c1-b950-bd844e256286"
+            },
+            {
+              "id": "031c87e0-c6f4-47e7-ab60-fcf887d8c6e3",
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            },
+            {
+              "id": "e2796c2f-099e-461b-9299-35529854968a",
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۵:۰۰ تا ۱۶:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
+          ],
+          "سرویس - علوم زیستی (جانوری)": [
+            {
+              "name": "فیزیک عمومی ۱- جانوری",
+              "prof": "",
+              "unitCount": "2",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۳:۰۰ تا ۱۴:۳۰",
+              "class1": "",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "علوم زیستی",
+              "targetGroup": "جانوری",
+              "id": "38824a9a-43f9-4486-a03d-21a7bd5e2bf2"
+            }
+          ],
+          "سرویس - علوم زیستی (بیوتک)": [
+            {
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": "16",
+              "day1": "دوشنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "علوم زیستی",
+              "targetGroup": "بیوتک",
+              "id": "7839f6d2-8741-4142-bc5e-2db765ec80cd"
+            },
+            {
+              "name": "فیزیک عمومی ۲-بیوتک",
+              "prof": "",
+              "unitCount": "2",
+              "studentCount": "",
+              "day1": "یک‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": false,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "علوم زیستی",
+              "targetGroup": "بیوتک",
+              "id": "fd45b55f-514f-46a0-bba1-fecc7913baea"
+            }
+          ],
+          "سرویس - علوم زیستی (سلولی)": [
+            {
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": "16",
+              "day1": "دوشنبه",
+              "time1": "۱۷:۰۰ تا ۱۸:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "علوم زیستی",
+              "targetGroup": "سلولی",
+              "id": "32163366-50d6-4aa5-8535-0987a31a2ef8"
+            }
+          ],
+          "سرویس - علوم زیستی (گیاهی)": [
+            {
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": "16",
+              "day1": "سه‌شنبه",
+              "time1": "۸:۰۰ تا ۹:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "examDate": "",
+              "examTime": "",
+              "examLocation": "",
+              "isService": true,
+              "serviceFaculty": "علوم زیستی",
+              "targetGroup": "گیاهی",
+              "id": "1266a399-489d-4775-9fb7-238af52d323b"
+            },
+            {
+              "id": "4ecea597-9cab-496a-9914-3a6c796555ae",
+              "name": "آزمایشگاه فیزیک پایه ۱",
+              "prof": "",
+              "unitCount": "1",
+              "studentCount": 16,
+              "hasExercise": false,
+              "isLab": true,
+              "isFirstTime": false,
+              "isService": false,
+              "serviceFaculty": "",
+              "day1": "سه‌شنبه",
+              "time1": "۱۰:۰۰ تا ۱۱:۳۰",
+              "class1": "آزمایشگاه فیزیک پایه ۱",
+              "day2": "",
+              "time2": "",
+              "class2": "",
+              "examDate": "",
+              "examTime": "",
+              "examLocation": ""
+            }
           ]
         }
       },
@@ -1605,6 +1877,36 @@
           "defaultUnitCount": "3",
           "id": "95445cda-1a85-46b8-985a-d92e48252fe2",
           "name": "فیزیک الکترونیک"
+        },
+        {
+          "name": "فیزیک عمومی ۱ شیمی گروه ۱",
+          "defaultUnitCount": "3",
+          "id": "372be37c-9fb1-4c44-b8e3-f07ff7a70bcf"
+        },
+        {
+          "name": "فیزیک عموم۱ - شیمی - گروه۲",
+          "defaultUnitCount": "3",
+          "id": "abfa24bf-8616-4469-8f6f-57c8c2ea2a9b"
+        },
+        {
+          "name": "فیزیک عمومی ۱-جانوری",
+          "defaultUnitCount": "3",
+          "id": "e5e663fa-c2cc-44fd-8c31-b310e42142b4"
+        },
+        {
+          "name": "آزمایشگاه فیزیک پایه ۱",
+          "defaultUnitCount": "1",
+          "id": "68b3ad66-d69c-479a-ae3b-4c1a99deebf1"
+        },
+        {
+          "name": "فیزیک عمومی ۲-بیوتک",
+          "defaultUnitCount": "2",
+          "id": "a221cf3d-4761-4854-8529-4db8cdf38955"
+        },
+        {
+          "name": "فیزیک عمومی ۱- جانوری",
+          "defaultUnitCount": "2",
+          "id": "21174992-43d1-4c22-bb7f-918bc7c04539"
         }
       ],
       "targetGroupsDatabase": [
@@ -1667,6 +1969,26 @@
           "id": "default_zltnro4z8",
           "name": "مواد",
           "faculty": "فنی و مهندسی"
+        },
+        {
+          "name": "جانوری",
+          "faculty": "علوم زیستی",
+          "id": "a8fd5e16-b99c-4adc-9327-431de832919f"
+        },
+        {
+          "name": "سلولی",
+          "faculty": "علوم زیستی",
+          "id": "190e1a04-6fd5-48d1-a6e4-d30526f2239d"
+        },
+        {
+          "name": "بیوتک",
+          "faculty": "علوم زیستی",
+          "id": "114448ce-ba94-4225-9e15-dd2169d225a2"
+        },
+        {
+          "name": "گیاهی",
+          "faculty": "علوم زیستی",
+          "id": "afd3c5e7-f472-403c-80bb-c0a0739e7172"
         }
       ],
       "coursesDatabase": [
@@ -3295,6 +3617,48 @@
           "courseType": "بدون نوع",
           "unitCount": "3",
           "id": "76df4824-8d48-4ea2-b5fc-71a0a43ed22d"
+        },
+        {
+          "name": "آزمایشگاه اپتیک و لیزر ارشد",
+          "courseType": "بدون نوع",
+          "unitCount": "2",
+          "id": "e4c5907f-2f96-4f0a-a0c2-0c57a31d2859"
+        },
+        {
+          "name": "فیزیک عمومی ۱",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "0ec06295-4106-42c1-b940-d1c72125c727"
+        },
+        {
+          "name": "فیزیک عمومی ۱ شیمی گروه ۱",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "2b2f73fd-9d54-464b-aaa4-b7d632bc50a1"
+        },
+        {
+          "name": "فیزیک عموم۱ - شیمی - گروه۲",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "fa87383e-7c45-4449-916f-ef8984f17f55"
+        },
+        {
+          "name": "فیزیک عمومی ۱-جانوری",
+          "courseType": "بدون نوع",
+          "unitCount": "3",
+          "id": "034c7dd9-5b54-4cd9-8edb-e538d653db13"
+        },
+        {
+          "name": "فیزیک عمومی ۲-بیوتک",
+          "courseType": "بدون نوع",
+          "unitCount": "2",
+          "id": "ee02a0c1-0da6-43d4-9d6c-b5107aa130c9"
+        },
+        {
+          "name": "فیزیک عمومی ۱- جانوری",
+          "courseType": "بدون نوع",
+          "unitCount": "2",
+          "id": "9a1d3122-37cb-4904-94d9-d4ec37208db9"
         }
       ],
       "profsDatabase": [
@@ -3370,7 +3734,7 @@
     "labMultiplier": 1.3,
     "exerciseBonus": 0.7
   },
-  "lastUpdated": "2026-12-30T19:53:16.877Z",
-  "version": "7.2.25",
+  "lastUpdated": "2027-01-01T08:18:55.825Z",
+  "version": "7.2.26",
   "schemaVersion": 1
 }
